@@ -65,6 +65,7 @@
     "Phosphorus as phosphorus, water, filtered": 1,
     "Phosphorus as phosphorus, water, unfiltered": 1322
   },
+  "maumee_control_target": "Phosphorus as phosphorus, water, filtered",
   "diagnosed_case_illustration": [
     {
       "example": "Earlier station with literal (control)",
@@ -119,9 +120,10 @@
         "number_matches_selected_row": true,
         "population_matches_selected_row": true,
         "number_matches_named_population": true,
-        "units_match": true
+        "units_match": true,
+        "selected_population_matches_target": false
       },
-      "passes": true
+      "passes": false
     },
     {
       "example": "Filtered control",
@@ -131,7 +133,8 @@
         "number_matches_selected_row": true,
         "population_matches_selected_row": true,
         "number_matches_named_population": true,
-        "units_match": true
+        "units_match": true,
+        "selected_population_matches_target": true
       },
       "passes": true
     }

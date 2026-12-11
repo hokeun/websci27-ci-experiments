@@ -19,7 +19,7 @@ NAMES = {
     "bird-occupancy": "Chance the bird uses a site",
     "classification-training": "Classifier training accuracy",
     "soil-duplicates": "Soil records with duplicate keys",
-    "macroinvertebrate-richness": "Animal groups per sample (mean)",
+    "macroinvertebrate-richness": "Mean taxa per sample",
     "harvard-missing": "Missing temperature readings",
     "filtered-phosphorus": "Phosphorus results in filtered water",
     "january-discharge": "Mean January river flow (ft³/s)",
@@ -86,13 +86,21 @@ def render(root, tab, out):
     native = {(r["claim_id"], r["condition"]): r for r in read(tab / "native/paired.csv")}
     portal = json.loads((tab / "neon-portal.json").read_text())
     spectra, bird = portal["field-spectra"], portal["bird-occupancy"]
+    if spectra["taxa_reproduced"] != spectra["taxa_displayed"]:
+        raise ValueError("The later release no longer reproduces all displayed taxon counts")
     if bird["displayed_cell"] != 0 or bird["detection_history_cell"] != 0:
         raise ValueError("The verified BARR site-year is no longer a nondetection")
+    james = service["january-discharge", "A"]
+    phosphorus = service["filtered-phosphorus", "A"]
     later = {
-        "field-spectra": f"Portal ZIP reproduced {spectra['taxa_reproduced']}/{spectra['taxa_displayed']} taxon counts",
-        "bird-occupancy": f"Portal ZIP reproduced {bird['site']}'s {bird['year']} nondetection",
-        "filtered-phosphorus": "Later service reproduced the filtered count of one",
-        "january-discharge": "Later service reproduced the James River mean",
+        "field-spectra": ("Named release only",
+                         f"{spectra['taxa_displayed']} taxa and all {spectra['taxa_reproduced']} sample counts"),
+        "bird-occupancy": ("Named release only",
+                           f"{bird['site']} {bird['year']} nondetection only. Occupancy unverified"),
+        "filtered-phosphorus": ("Later capture only", f"{phosphorus['computed_value']} filtered result"),
+        "january-discharge": ("Later capture only",
+                              f"January mean of {display_number(james['computed_value'])} ft³/s "
+                              f"from {james['denominator_rows']} days"),
     }
     rows = []
     for rank in ranks:
@@ -104,14 +112,15 @@ def render(root, tab, out):
             if a != b:
                 raise ValueError(f"Show separate arms for {cid}, whose outcomes differ")
             outcome = a
+        link, recomputed = later[cid] if outcome != "unpaired" else ("", "")
         rows.append(dict(portal=rank["portal"], claim_id=cid, unit=claim["unit"], prose=claim["prose_value"],
                          displayed=claim["display_normalized"], page_result=claim["page_result"],
                          historical_endpoint="not_reached" if outcome != "unpaired" else "unpaired",
-                         evidence_in_both_arms=outcome, later_evidence=later.get(cid, "")))
+                         evidence_in_both_arms=outcome, link_to_page_build=link, what_was_recomputed=recomputed))
     write_csv(out / "claim-outcomes.csv", rows)
 
     with plt.rc_context(figure_style()):
-        heights = [19 if r["later_evidence"] else 12 for r in rows]
+        heights = [19 if r["what_was_recomputed"] else 12 for r in rows]
         height = sum(heights) + 22
         fig = plt.figure(figsize=(7.04, height / 72))
         ax = fig.add_axes([.002, .004, .996, .992])
@@ -122,9 +131,9 @@ def render(root, tab, out):
         alignment = ("left", "left", "right", "right", "center")
         for x, label, ha in zip(xs, heads, alignment):
             ax.text(x, 10, label, ha=ha, va="center", weight="bold", fontsize=7.75, color="#172f39")
-        ax.text(.636, 10, "Original timed runs\n(both conditions)", ha="center", va="center",
+        ax.text(.636, 10, "Link to page build", ha="center", va="center",
                 weight="bold", fontsize=7.9, linespacing=1.0, color="#172f39")
-        ax.text(.718, 10, "Later evidence for timed cases", ha="left", va="center",
+        ax.text(.718, 10, "What was recomputed", ha="left", va="center",
                 weight="bold", fontsize=7.9, color="#172f39")
         tints = {"agrees": "#deeee5", "differs": "#f8e5cc", "uncheckable": "#e8ecee",
                  "rounding_boundary": "#f7efcc"}
@@ -145,10 +154,9 @@ def render(root, tab, out):
                 color = COLORS[row["page_result"]] if col == 4 else "#182d37"
                 ax.text(x, y, value, ha=ha, va="center", color=color, fontsize=7.9 if col in (1, 4) else 8.1,
                         weight="bold" if col == 0 else "normal")
-            selected = row["historical_endpoint"] == "not_reached"
-            ax.text(.636, y, "Inputs not recovered" if selected else "Not selected", ha="center",
+            ax.text(.636, y, row["link_to_page_build"] or "—", ha="center",
                     va="center", fontsize=7.85, color="#203740")
-            follow = textwrap.fill(row["later_evidence"] or "—", width=30, break_long_words=False)
+            follow = textwrap.fill(row["what_was_recomputed"] or "—", width=32, break_long_words=False)
             ax.text(.718, y, follow, ha="left", va="center", fontsize=8.0, linespacing=1.0,
                     color="#205547" if row["evidence_in_both_arms"] == "release_http_403" else "#203740")
             top += row_height

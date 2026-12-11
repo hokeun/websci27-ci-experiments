@@ -205,7 +205,7 @@ def field_tests(james_row):
     return results
 
 
-def phosphorus_test(name, table, inline, selected, printed_fraction=None):
+def phosphorus_test(name, table, inline, selected, printed_fraction=None, *, target_characteristic=None):
     label = selected[inline["label_column"]]
     stem, fraction = label.rsplit(", ", 1)
     declared = stem + ", " + (printed_fraction if printed_fraction is not None else fraction)
@@ -217,6 +217,8 @@ def phosphorus_test(name, table, inline, selected, printed_fraction=None):
               "population_matches_selected_row": declared == label,
               "number_matches_named_population": number == declared_row["resultCount"],
               "units_match": inline["count_column"] == "resultCount"}
+    if target_characteristic is not None:
+        checks["selected_population_matches_target"] = label == target_characteristic
     return {"example": name, "selected_widget_row": selected["widget_row"], "sentence": sentence,
             "checks": checks, "passes": all(checks.values())}
 
@@ -228,20 +230,29 @@ def rebuild():
     early, changed = history[:2]
     old_row, new_row = monthly[early["station_id"]], monthly[changed["station_id"]]
     unfiltered = unique_row(table, inline["label_column"], inline["selected_characteristic"])
-    filtered = unique_row(table, inline["label_column"], "Phosphorus as phosphorus, water, filtered")
+    stem = inline["selected_characteristic"].rsplit(", ", 1)[0]
+    filtered = unique_row(table, inline["label_column"], stem + ", " + inline["printed_fraction"])
+    # The question specifies its population independently of the tutorial's selector.
+    target_characteristic = "Phosphorus as phosphorus, water, filtered"
+    generated_unfiltered = phosphorus_test("Unfiltered count with generated characteristic", table, inline, unfiltered,
+                                          target_characteristic=target_characteristic)
     tests = [flow_test("Earlier station with literal (control)", old_row,
                        generated_flow_fields(old_row, early["literal_ft3_s"])),
              flow_test("Changed station with surviving literal", new_row,
                        generated_flow_fields(new_row, changed["literal_ft3_s"])),
              flow_test("Changed station with generated number and scope", new_row, generated_flow_fields(new_row)),
              phosphorus_test("Unfiltered count with fixed word", table, inline, unfiltered, inline["printed_fraction"]),
-             phosphorus_test("Unfiltered count with generated characteristic", table, inline, unfiltered),
-             phosphorus_test("Filtered control", table, inline, filtered)]
-    require([t["passes"] for t in tests] == [True, False, True, False, True, True],
+             generated_unfiltered,
+             phosphorus_test("Filtered control", table, inline, filtered, target_characteristic=target_characteristic)]
+    require([t["passes"] for t in tests] == [True, False, True, False, False, True],
             "Diagnosed examples or matched controls produced unexpected outcomes")
+    failures = [key for key, passed in generated_unfiltered["checks"].items() if not passed]
+    require(failures == ["selected_population_matches_target"],
+            "The internally consistent unfiltered sentence must fail only the independent population check")
     return {"analysis_date": SOURCES["analysis_date"], "discharge_source_history": history,
             "station_months": list(monthly.values()), "maumee_inline": inline, "page_renderings": summaries,
-            "separate_service_result_identifiers": service_counts(), "diagnosed_case_illustration": tests,
+            "separate_service_result_identifiers": service_counts(), "maumee_control_target": target_characteristic,
+            "diagnosed_case_illustration": tests,
             "independent_sentence_fields": field_tests(new_row)}
 
 
