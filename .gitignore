@@ -1,0 +1,8 @@
+/raw/
+/.venv/
+__pycache__/
+.DS_Store
+/build/
+
+# The Palmer replay regenerates these copies from the versioned source tables.
+/experiments/v1-baseline/palmer/archive-run/*-curated.csv

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence for the nine tutorial claims</title>
+<style>body{max-width:52rem;margin:2rem auto;padding:0 1rem;font:1rem/1.55 Georgia,serif;color:#1b272d}
+h1,h2,h3,th{line-height:1.25}section{border-top:1px solid #aaa;margin:2rem 0}pre{white-space:pre-wrap;
+overflow-wrap:anywhere;background:#f4f5f5;padding:1rem;font-size:.9em}table{border-collapse:collapse}
+th,td{padding:.35rem;border:1px solid #aaa;text-align:left}a{color:#145471}</style>
+<h1>Evidence for the nine tutorial claims</h1>
+<p>Each entry shows the dated page text and code in reading order. The Maumee entry displays the two
+phosphorus rows from its interactive table. Source files open as plain text. The
+<a href="index.csv">evidence index</a> records the original and excerpt digests, units and classifications.
+See the <a href="../../DATA-NOTICES.md">source credits and terms</a>.</p>
+<ol><li><a href="#field-spectra">Taxa in retained field spectra</a></li>
+<li><a href="#bird-occupancy">Fitted occupancy probability</a></li>
+<li><a href="#classification-training">Training-sample accuracy</a></li>
+<li><a href="#soil-duplicates">Soil-moisture records with duplicated keys</a></li>
+<li><a href="#macroinvertebrate-richness">Mean local richness</a></li>
+<li><a href="#harvard-missing">Missing air-temperature entries</a></li>
+<li><a href="#filtered-phosphorus">Filtered phosphorus results</a></li>
+<li><a href="#january-discharge">January 2024 mean discharge</a></li>
+<li><a href="#choptank-rows">Returned 15-minute discharge records</a></li></ol>
+<section id="field-spectra"><h2>Taxa in retained field spectra</h2><p>printed table. Seven taxonID rows after the 350 nm filter; n counts samples within each taxon.</p><p>Bridget Hass · NEON · 2026-12-10T02:45:08+00:00. <a href="sources/field-spectra.html.txt">Captured source</a>, original lines 789–802. <a href="https://www.neonscience.org/resources/learning-hub/tutorials/explore-field-spectra">Explore Field Spectra Data - Scaling Ground and Airborne Observations</a>.</p>
+<p>We can see there are 7 different species represented. We can get the count of each of the taxonIDs as follows. The filter(wavelength == 350) makes it so that we are not counting all 426 bands for each sample.</p>
+<pre>spectra_top_black %&gt;% 
+  filter(wavelength == 350) %&gt;% 
+  count(taxonID, sort = TRUE)
+
+##   taxonID n
+## 1   PICOL 5
+## 2   PIPOS 5
+## 3   POTR5 5
+## 4    PIEN 3
+## 5   PIFL2 3
+## 6    PSME 3
+## 7   ABLAL 1</pre>
+</section>
+<section id="bird-occupancy"><h2>Fitted occupancy probability</h2><p>printed table. Estimate in the psi row (occupancy); the next row, p, estimates detection.</p><p>Anushka Gupta · NEON · 2026-12-10T02:45:08+00:00. <a href="sources/bird-occupancy.html.txt">Captured source</a>, original lines 1144–1174. <a href="https://www.neonscience.org/resources/learning-hub/tutorials/bird-occupancy-modelling">Estimating Bird Occupancy and Detection Using NEON Observational Data</a>.</p>
+<h3>Displaying Results</h3>
+<p>Now that we have a model, we can examine our estimated values. We can use the print_one_site_estimates() function to retrieve our estimates, and then do some light data wrangling to shape the results into a presentable table.</p>
+<pre>ests &lt;- as.data.frame(print_one_site_estimates(mod = birds_occupancy_simple))
+
+
+
+#Rename some values for readability
+
+ests &lt;- ests[1:2,] %&gt;% 
+  mutate(parm = c(&quot;psi&quot;, &quot;p&quot;)) %&gt;% 
+  select(parm, est, se, lower, upper) %&gt;% 
+  rename(., 
+    c(
+      Parameter = parm,
+      Estimate = est,
+      SE = se, # Standard Error
+      L95 = lower, #95% Confidence Interval - Lower Boundary
+      U95 = upper #95% Confidence Interval - Upper Boundary
+    )
+  ) %&gt;% 
+  `rownames&lt;-`(seq_len(nrow(ests[1:2,])))
+
+
+
+ests
+
+##   Parameter  Estimate         SE       L95       U95
+## 1       psi 0.4681362 0.07279173 0.3316722 0.6095392
+## 2         p 0.8604286 0.02643372 0.8001831 0.9046737</pre>
+<p>From these results, we see that Melanerpes carolinus has an estimated occupancy probability (ψ) of about 0.47. This means that if you randomly select a NEON site, there is roughly a 47% chance that the species can be found at that site—equivalently, the species is present at about 47% of NEON sites in this dataset. We can see that if we overlay a range map for Melanerpes carolinus, it covers roughly half of NEON sites.</p>
+</section>
+<section id="classification-training"><h2>Training-sample accuracy</h2><p>code without numerical output. The training command prints to the Earth Engine console. The page gives 0.99 in prose.</p><p>John Musinsky and Bridget Hass · NEON · 2026-12-10T02:45:34+00:00. <a href="sources/classification-training.html.txt">Captured source</a>, original lines 845–895. <a href="https://www.neonscience.org/resources/learning-hub/tutorials/aop-gee-random-forest-classification">Random Forest Species Classification using AOP and TOS data in GEE</a>.</p>
+<h3>Assess Model Performance</h3>
+<p>Next we can assess the performance of this classification, by looking at some different metrics. The train accuracy should be high (close to 1, or 100%), as it is testing the performance on the data used to generate the model - however, it is not an accurate representation of the actual accuracy. Instead, the test accuracy tends to be a little more reliable, as it is an independent assessment on the separate (test) data set.</p>
+<pre>// Accuracy Assessment
+// Calculate a confusion matrix and overall accuracy for the training sample
+// Note that this overestimates the accuracy of the model since it does not consider the test sample
+var train_accuracy = trained_classifier.confusionMatrix().accuracy();
+print(&#x27;Train Accuracy&#x27;, train_accuracy);</pre>
+<p>If you look at the console, you should see a train accuracy of close to 0.99, pretty good! But we expect this to be good, because we are calculating the accuracy of the samples we used to generate the model. It is not representative of the actual model accuracy.</p>
+<p>We can also look at some other accuracy metrics. We won&#x27;t go into details on each of these, but highlight some of the main takeaways for each of the metrics. For more information on accuracy assessments, you can also refer to  Qiusheng Wu&#x27;s Accuracy Assessment for Image Classification Tutorial</p>
+<ul><li>Confusion Matrix: 2D matrix for a classifier based on its training data, where Axis 0 of the matrix corresponds to the input classes (reference data), and axis 1 corresponds to the output classes (classified data). The rows and columns start at class 0 and increase sequentially up to the maximum class value.</li><li>Overall Accuracy: conveys what proportion were mapped correctly out of all of the reference sites (includes training and test data)</li><li>Kappa Coefficient: evaluates how well a classification performs as compared to randomly assigning classes</li><li>Producer&#x27;s Accuracy: frequency with which a real feature on the ground is correctly shown in the classified map (corresponds to error of omission)</li><li>User&#x27;s Accuracy: frequency with which a feature in the classified map will actually be present on the ground (corresponds to error of commission)</li></ul>
+<pre>// Test the classification accuracy (more reliable estimation of accuracy)
+// Extract spectral signatures from airshed reflectance image for test sample
+var test = clbj_sdr_chm_airshed.sampleRegions({
+  collection: test,
+  properties: [&#x27;taxonIDnum&#x27;],
+  scale: 1,
+  tileScale: 16
+});
+
+// Calculate different test accuracy estimates
+var test_classification = test.classify(trained_classifier);
+print(&#x27;Confusion Matrix&#x27;, test_classification.errorMatrix(&#x27;taxonIDnum&#x27;, &#x27;classification&#x27;));
+print(&#x27;Overall Accuracy&#x27;, test_classification.errorMatrix(&#x27;taxonIDnum&#x27;, &#x27;classification&#x27;).accuracy());
+// Kappa Coefficient: evaluates how well a classification performs as compared to randomly assigning values
+print(&#x27;Kappa Coefficient&#x27;, test_classification.errorMatrix(&#x27;taxonIDnum&#x27;, &#x27;classification&#x27;).kappa());
+// Producer&#x27;s Accuracy: frequency with which a real feature on the ground is correctly shown in the classified map (corresponds to error of omission)
+print(&#x27;Producers Accuracy&#x27;, test_classification.errorMatrix(&#x27;taxonIDnum&#x27;, &#x27;classification&#x27;).producersAccuracy());
+// User&#x27;s Accuracy: frequency with which a feature in the classified map will actually be present on the ground (corresponds to error of commission)
+print(&#x27;Users Accuracy&#x27;, test_classification.errorMatrix(&#x27;taxonIDnum&#x27;, &#x27;classification&#x27;).consumersAccuracy());</pre>
+<p>When you look in the Console and expand the metrics, you can assess the values. Note each taxon ID is assigned a number so you will need to refer to the order in the code to understand the Confusion Matrix as well as the Producer&#x27;s and User&#x27;s Accuracy. Each class is listed below for reference, along with the number of training samples for each of the species, in parentheses. When interpreting accuracy, it&#x27;s important to consider how many training samples were used to generate the model; the model accuracy is impacted if there is poor representation in the training data.</p>
+<ol start="0"><li>CELA - Sugarberry (12)</li><li>JUVI - Eastern Redcedar (35)</li><li>PRME - Mexican Plum (2)</li><li>QUMA3 - Blackjack Oak (26)</li><li>QUST - Post Oak (162)</li><li>ULAL - Winged Elm (5)</li><li>ULCR - Cedar Elm (18)</li><li>GRSS - Grass (8)</li><li>WATR - Water (6)</li><li>SHADE - Shade (9)</li></ol>
+<h3>Display Model Results</h3>
+</section>
+<section id="soil-duplicates"><h2>Soil-moisture records with duplicated keys</h2><p>printed message. The first removeDups call reports no duplicate soil-moisture keys.</p><p>Claire K. Lunch · NEON · 2026-12-10T02:45:31+00:00. <a href="sources/soil-duplicates.html.txt">Captured source</a>, original lines 663–674. <a href="https://www.neonscience.org/resources/learning-hub/tutorials/new-features-2025">New Resources for Working with NEON Data</a>.</p>
+<h3>Feature: Check for duplicate records</h3>
+<pre>moisturedups &lt;- removeDups(sls_soilMoisture, 
+                           variables_10086)
+
+## No duplicated key values found!
+
+chemdups &lt;- removeDups(sls_soilChemistry,
+                       variables_10086)
+
+## No duplicated key values found!</pre>
+<p>Neither table contains any duplicates. This is common - staff internal to NEON take advantage of these code resources, too, and use them to detect and resolve duplicates. However, especially if you use Provisional data, it&#x27;s a good idea to check. See the neonOS tutorial for more details about the removeDups() function, and to see an example that does contain duplicates.</p>
+</section>
+<section id="macroinvertebrate-richness"><h2>Mean local richness</h2><p>printed scalar. The mean of order-zero Hill richness is 30.17635 taxa per sample.</p><p>Eric R. Sokol · NEON · 2026-12-10T02:45:08+00:00. <a href="sources/macroinvertebrate-richness.html.txt">Captured source</a>, original lines 1190–1215. <a href="https://www.neonscience.org/resources/learning-hub/tutorials/aquatic-diversity-macroinvertebrates">Explore and work with NEON biodiversity data from aquatic ecosystems</a>.</p>
+<h3>Alpha diversity is average local richness.</h3>
+<p>Order q = 0 alpha diversity calculated for our dataset returns a mean local richness (i.e., species counts) of ~30 taxa per sample across the entire data set.</p>
+<pre># Here we use vegan::renyi to calculate Hill numbers
+
+# If hill = FALSE, the function returns an entropy
+
+# If hill = TRUE, the function returns the exponentiated
+
+# entropy. In other words:
+
+# exp(renyi entropy) = Hill number = &quot;species equivalent&quot;
+
+
+
+# Note that for this function, the &quot;scales&quot; argument 
+
+# determines the order of q used in the calculation
+
+
+
+table_sample_by_taxon_density_wide %&gt;%
+  vegan::renyi(scales = 0, hill = TRUE) %&gt;%
+  mean()
+
+## [1] 30.17635</pre>
+</section>
+<section id="harvard-missing"><h2>Missing air-temperature entries</h2><p>printed scalar. The sum of is.na(airt) is two. The interval count occurs in prose.</p><p>Megan A. Jones, Marisa Guarinello, Courtney Soderberg and Leah A. Wasser · NEON · 2026-12-10T02:45:40+00:00. <a href="sources/harvard-missing.html.txt">Captured source</a>, original lines 860–878. <a href="https://www.neonscience.org/resources/learning-hub/tutorials/dc-subset-data-no-data-values-r">Time Series 03: Cleaning &amp; Subsetting Time Series Data in R - NoData Values &amp; Subset by Date</a>.</p>
+<h3>NoData Values Can Impact Calculations</h3>
+<p>It is important to consider NoData values when performing calculations on our
+data. For example, R will not properly calculate certain functions if there
+are NA values in the data, unless we explicitly tell it to ignore them.</p>
+<pre># calculate mean of air temperature
+mean(harMet15.09.11$airt)
+
+## [1] NA
+
+# are there NA values in our data?
+sum(is.na(harMet15.09.11$airt))
+
+## [1] 2</pre>
+<p>R will not return a value for the mean as there NA values in the air
+temperature column. Because there are only 2 missing values (out of 105,108) for
+air temperature, we aren&#x27;t that worried about a skewed 3 year mean. We can tell
+R to ignore noData values in the mean calculations using na.rm=
+(NA.remove).</p>
+</section>
+<section id="filtered-phosphorus"><h2>Filtered phosphorus results</h2><p>embedded widget. resultCount is one for filtered (row 107) and 1,318 for unfiltered (row 3).</p><p>Laura A. DeCicco · USGS · 2026-12-10T02:45:50+00:00. <a href="sources/filtered-phosphorus.html.txt">Captured source</a>, original lines 180–203. <a href="https://water.code-pages.usgs.gov/dataRetrieval/articles/samples_data.html">Introducing read_waterdata_samples</a>.</p>
+<h3>Retrieving data from a known site</h3>
+<p>Let’s say we have a USGS site. We can check the data available at
+that site using summarize_waterdata_samples like this:</p>
+<pre>library(dataRetrieval)
+site &lt;- &quot;USGS-04183500&quot;
+
+data_at_site &lt;- summarize_waterdata_samples(monitoringLocationIdentifier = site)</pre>
+<pre>## GET: https://api.waterdata.usgs.gov/samples-data/summary/USGS-04183500?mimeType=text%2Fcsv</pre>
+<p>Explore the results:</p>
+<table><caption>Phosphorus rows from the embedded widget, in display order</caption><tr><th>Row</th><th>characteristicUserSupplied</th><th>resultCount</th><th>activityCount</th></tr>
+<tr><td>3</td><td>Phosphorus as phosphorus, water, unfiltered</td><td>1318</td><td>1318</td></tr>
+<tr><td>107</td><td>Phosphorus as phosphorus, water, filtered</td><td>1</td><td>1</td></tr>
+</table>
+<p>We see there’s 1318 filtered phosphorus values available. Note that
+if we ask for a simple characteristic = “Phosphorus”, we’d get back both
+filtered and unfiltered, which might not be appropriate to mix together
+in an analysis. “characteristicUserSupplied” allows us to query by a
+very specific set of data. It is similar to a long-form USGS parameter
+code.</p>
+<p>To get that data, use the read_waterdata_samples
+function:</p>
+<pre>user_char &lt;- &quot;Phosphorus as phosphorus, water, unfiltered&quot;
+phos_data &lt;- read_waterdata_samples(monitoringLocationIdentifier = site,
+                        characteristicUserSupplied = user_char)</pre>
+</section>
+<section id="january-discharge"><h2>January 2024 mean discharge</h2><p>printed table. Row 1 is the January 2024 month at USGS-02037500; value is 15787.097 ft^3/s.</p><p>U.S. Geological Survey · USGS · 2026-12-10T02:45:49+00:00. <a href="sources/january-discharge.html.txt">Captured source</a>, original lines 473–531. <a href="https://water.code-pages.usgs.gov/dataRetrieval/articles/daily_data_statistics.html">Introducing read_waterdata_statistics_*</a>.</p>
+<h3>Fetching monthly and annual statistics within a date range</h3>
+<p>Unlike day- or month-of-year statistics, which summarize typical
+seasonal conditions across many years, the
+read_waterdata_stats_daterange() function returns summaries
+for specific months and years within a requested date range. Consider
+the example below where we fetch the average discharge value for the
+month of January, 2024. Notice that the start_date and
+end_date arguments are given in YYYY-MM-DD
+format.</p>
+<pre>jan_daterange_mean &lt;-
+  read_waterdata_stats_daterange(
+    monitoring_location_id = site1,
+    parameter_code = &quot;00060&quot;,
+    computation = &quot;arithmetic_mean&quot;,
+    start_date = &quot;2024-01-01&quot;,
+    end_date = &quot;2024-01-31&quot;
+  )
+
+jan_daterange_mean
+#&gt; Simple feature collection with 3 features and 21 fields
+#&gt; Geometry type: POINT
+#&gt; Dimension:     XY
+#&gt; Bounding box:  xmin: -77.54693 ymin: 37.5632 xmax: -77.54693 ymax: 37.5632
+#&gt; Geodetic CRS:  WGS 84
+#&gt;   parameter_code unit_of_measure            parent_time_series_id
+#&gt; 1          00060          ft^3/s 3995ee5508334084af0a1325f951eadf
+#&gt; 2          00060          ft^3/s 3995ee5508334084af0a1325f951eadf
+#&gt; 3          00060          ft^3/s 3995ee5508334084af0a1325f951eadf
+#&gt;   parent_statistic_id parent_statistic_name start_date   end_date interval_type
+#&gt; 1               00003                  Mean 2024-01-01 2024-01-31         month
+#&gt; 2               00003                  Mean 2024-01-01 2024-12-31 calendar_year
+#&gt; 3               00003                  Mean 2023-10-01 2024-09-30    water_year
+#&gt;       value sample_count approval_status                       computation_id
+#&gt; 1 15787.097           31        approved e28d0b45-fa57-40d2-889f-d06ec637dee7
+#&gt; 2  6795.699          366        approved 016fa82b-17b5-42eb-b8ff-4fd07b4f97b5
+#&gt; 3  6306.902          366        approved 0301bf09-f697-4c8f-9b0f-5219d0805d80
+#&gt;       computation percentile monitoring_location_id
+#&gt; 1 arithmetic_mean         NA          USGS-02037500
+#&gt; 2 arithmetic_mean         NA          USGS-02037500
+#&gt; 3 arithmetic_mean         NA          USGS-02037500
+#&gt;        monitoring_location_name site_type site_type_code country_code
+#&gt; 1 JAMES RIVER NEAR RICHMOND, VA    Stream             ST           US
+#&gt; 2 JAMES RIVER NEAR RICHMOND, VA    Stream             ST           US
+#&gt; 3 JAMES RIVER NEAR RICHMOND, VA    Stream             ST           US
+#&gt;   state_code county_code                  geometry
+#&gt; 1         51         087 POINT (-77.54693 37.5632)
+#&gt; 2         51         087 POINT (-77.54693 37.5632)
+#&gt; 3         51         087 POINT (-77.54693 37.5632)</pre>
+<p>Instead of time_of_year and
+time_of_year_type columns, this output contains
+start_date, end_date, and
+interval_type columns representing the daterange over which
+the average was calculated. The first row shows the average January,
+2024 discharge was about 112 cubic feet per second. We again have extra
+rows: the second row contains the calendar year 2024
+average and the third contains the water year 2024
+average.</p>
+</section>
+<section id="choptank-rows"><h2>Returned 15-minute discharge records</h2><p>code without numerical output. The assignment is followed by prose giving 96. The page displays neither rows nor a count.</p><p>Laura A. DeCicco and Robert M. Hirsch · USGS · 2026-12-10T02:45:49+00:00. <a href="sources/choptank-rows.html.txt">Captured source</a>, original lines 588–608. <a href="https://water.code-pages.usgs.gov/dataRetrieval/articles/dataRetrieval.html">Introduction to the dataRetrieval package</a>.</p>
+<h3>Unit Data</h3>
+<p>Any data collected at regular time intervals (such as 15-minute or
+hourly) are known as “unit values”. Many of these are delivered on a
+real time basis and very recent data (even less than an hour old in many
+cases) are available through the function
+read_waterdata_continuous. Here is an example of a
+retrieval of such data.</p>
+<pre>parameterCd &lt;- &quot;00060&quot; # Discharge
+startDate &lt;- &quot;2012-05-12&quot;
+endDate &lt;- &quot;2012-05-13&quot;
+dischargeUnit &lt;- read_waterdata_continuous(monitoring_location_id = siteNumber,
+                                           parameter_code = parameterCd,
+                                           time = c(startDate, endDate))</pre>
+<p>The retrieval produces a data frame that contains 96 rows (one for
+every 15 minute period in the day). They include all data collected from
+the startDate through the endDate (starting
+and ending with midnight locally-collected time). The dateTime column is
+converted to UTC (Coordinated Universal Time), so midnight EST will be 5
+hours earlier in the dateTime column (the previous day, at 7pm).</p>
+</section>
+</html>

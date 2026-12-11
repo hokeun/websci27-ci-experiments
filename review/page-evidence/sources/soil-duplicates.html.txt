@@ -1,0 +1,12 @@
+<h3>Feature: Check for duplicate records</h3>
+<pre><code>moisturedups &lt;- removeDups(sls_soilMoisture, 
+                           variables_10086)
+
+## No duplicated key values found!
+
+chemdups &lt;- removeDups(sls_soilChemistry,
+                       variables_10086)
+
+## No duplicated key values found!
+</code></pre>
+<p>Neither table contains any duplicates. This is common - staff internal to NEON take advantage of these code resources, too, and use them to detect and resolve duplicates. However, especially if you use Provisional data, it's a good idea to check. See the <code>neonOS</code> <a href="https://www.neonscience.org/resources/learning-hub/tutorials/neonos-duplicates-joins" target="_blank">tutorial</a> for more details about the <code>removeDups()</code> function, and to see an example that does contain duplicates.</p>

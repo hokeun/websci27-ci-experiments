@@ -1,0 +1,5 @@
+## # A tibble: 10 x 9
+##    siteID `2017` `2018` `2019` `2020` `2021` `2022` `2023` `2024`
+##    &lt;chr&gt;   &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;
+##  1 ABBY        0      0      0     NA      0      0      0      0
+##  2 BARR        0      0      0     NA      0      0      0      0

@@ -1,0 +1,185 @@
+{
+  "analysis_date": "2026-12-10",
+  "discharge_source_history": [
+    {
+      "revision": "a21564b2d3c7cd16bd8b1d2079702857ea2fadcc",
+      "station_id": "USGS-05428500",
+      "sentence": "The first row shows the average January, 2024 discharge was about 112 cubic feet per second.",
+      "literal_ft3_s": 112
+    },
+    {
+      "revision": "dcbef26e19a54f5f5d3b2418ed51925c5d0d9d79",
+      "station_id": "USGS-02037500",
+      "sentence": "The first row shows the average January, 2024 discharge was about 112 cubic feet per second.",
+      "literal_ft3_s": 112
+    },
+    {
+      "revision": "v2.7.27",
+      "station_id": "USGS-02037500",
+      "sentence": "The first row shows the average January, 2024 discharge was about 112 cubic feet per second.",
+      "literal_ft3_s": 112
+    }
+  ],
+  "station_months": [
+    {
+      "station_id": "USGS-05428500",
+      "start": "2024-01-01",
+      "end": "2024-01-31",
+      "unit": "ft^3/s",
+      "approved_days": 31,
+      "daily_sum": "3482.0",
+      "mean": "112.322581"
+    },
+    {
+      "station_id": "USGS-02037500",
+      "start": "2024-01-01",
+      "end": "2024-01-31",
+      "unit": "ft^3/s",
+      "approved_days": 31,
+      "daily_sum": "489400.0",
+      "mean": "15787.096774"
+    }
+  ],
+  "maumee_inline": {
+    "station_id": "USGS-04183500",
+    "count_column": "resultCount",
+    "label_column": "characteristicUserSupplied",
+    "selected_characteristic": "Phosphorus as phosphorus, water, unfiltered",
+    "printed_fraction": "filtered"
+  },
+  "page_renderings": [
+    {
+      "role": "frozen audit",
+      "printed_filtered_count": 1318,
+      "actually_filtered_results": 1,
+      "selected_unfiltered_results": 1318
+    },
+    {
+      "role": "alternate rendering of same tutorial",
+      "printed_filtered_count": 1310,
+      "actually_filtered_results": 1,
+      "selected_unfiltered_results": 1310
+    }
+  ],
+  "separate_service_result_identifiers": {
+    "Phosphorus as phosphorus, water, filtered": 1,
+    "Phosphorus as phosphorus, water, unfiltered": 1322
+  },
+  "diagnosed_case_illustration": [
+    {
+      "example": "Earlier station with literal (control)",
+      "sentence": "Mean discharge at USGS-05428500 from 2024-01-01 through 2024-01-31 was about 112 ft^3/s.",
+      "checks": {
+        "station_matches": true,
+        "interval_matches": true,
+        "number_matches_at_whole_unit": true,
+        "units_match": true
+      },
+      "passes": true
+    },
+    {
+      "example": "Changed station with surviving literal",
+      "sentence": "Mean discharge at USGS-02037500 from 2024-01-01 through 2024-01-31 was about 112 ft^3/s.",
+      "checks": {
+        "station_matches": true,
+        "interval_matches": true,
+        "number_matches_at_whole_unit": false,
+        "units_match": true
+      },
+      "passes": false
+    },
+    {
+      "example": "Changed station with generated number and scope",
+      "sentence": "Mean discharge at USGS-02037500 from 2024-01-01 through 2024-01-31 was about 15,787 ft^3/s.",
+      "checks": {
+        "station_matches": true,
+        "interval_matches": true,
+        "number_matches_at_whole_unit": true,
+        "units_match": true
+      },
+      "passes": true
+    },
+    {
+      "example": "Unfiltered count with fixed word",
+      "selected_widget_row": 3,
+      "sentence": "The summary for USGS-04183500 lists 1,318 results for \"Phosphorus as phosphorus, water, filtered\".",
+      "checks": {
+        "number_matches_selected_row": true,
+        "population_matches_selected_row": false,
+        "number_matches_named_population": false,
+        "units_match": true
+      },
+      "passes": false
+    },
+    {
+      "example": "Unfiltered count with generated characteristic",
+      "selected_widget_row": 3,
+      "sentence": "The summary for USGS-04183500 lists 1,318 results for \"Phosphorus as phosphorus, water, unfiltered\".",
+      "checks": {
+        "number_matches_selected_row": true,
+        "population_matches_selected_row": true,
+        "number_matches_named_population": true,
+        "units_match": true
+      },
+      "passes": true
+    },
+    {
+      "example": "Filtered control",
+      "selected_widget_row": 107,
+      "sentence": "The summary for USGS-04183500 lists 1 result for \"Phosphorus as phosphorus, water, filtered\".",
+      "checks": {
+        "number_matches_selected_row": true,
+        "population_matches_selected_row": true,
+        "number_matches_named_population": true,
+        "units_match": true
+      },
+      "passes": true
+    }
+  ],
+  "independent_sentence_fields": [
+    {
+      "example": "Independent James control",
+      "sentence": "Mean discharge at USGS-02037500 from 2024-01-01 through 2024-01-31 was about 15,787 ft^3/s.",
+      "checks": {
+        "station_matches": true,
+        "interval_matches": true,
+        "number_matches_at_whole_unit": true,
+        "units_match": true
+      },
+      "passes": true
+    },
+    {
+      "example": "Station label only",
+      "sentence": "Mean discharge at USGS-05428500 from 2024-01-01 through 2024-01-31 was about 15,787 ft^3/s.",
+      "checks": {
+        "station_matches": false,
+        "interval_matches": true,
+        "number_matches_at_whole_unit": true,
+        "units_match": true
+      },
+      "passes": false
+    },
+    {
+      "example": "Unit label only",
+      "sentence": "Mean discharge at USGS-02037500 from 2024-01-01 through 2024-01-31 was about 15,787 m^3/s.",
+      "checks": {
+        "station_matches": true,
+        "interval_matches": true,
+        "number_matches_at_whole_unit": true,
+        "units_match": false
+      },
+      "passes": false
+    },
+    {
+      "example": "Interval end only",
+      "sentence": "Mean discharge at USGS-02037500 from 2024-01-01 through 2024-01-30 was about 15,787 ft^3/s.",
+      "checks": {
+        "station_matches": true,
+        "interval_matches": false,
+        "number_matches_at_whole_unit": true,
+        "units_match": true
+      },
+      "passes": false
+    }
+  ]
+}

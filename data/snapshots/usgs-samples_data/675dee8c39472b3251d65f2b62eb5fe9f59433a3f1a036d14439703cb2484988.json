@@ -1,0 +1,9 @@
+{
+  "url": "https://water.code-pages.usgs.gov/dataRetrieval/articles/samples_data.html",
+  "resolved_url": "https://water.code-pages.usgs.gov/dataRetrieval/articles/samples_data.html",
+  "unit_id": "usgs-samples_data",
+  "sha256": "675dee8c39472b3251d65f2b62eb5fe9f59433a3f1a036d14439703cb2484988",
+  "captured_at": "2026-12-10T02:45:50+00:00",
+  "method": "HTTP GET",
+  "bytes": 75253
+}

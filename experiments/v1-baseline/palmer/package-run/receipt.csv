@@ -1,0 +1,2 @@
+"package_version","input_sha256","rows","columns","complete_rows","incomplete_rows","missing_cells","run_utc","r_version","os","arch"
+"0.1.1","f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",344,8,333,11,19,"2026-12-10T04:08:43Z","R version 4.6.2 (2026-10-29)","Darwin","aarch64"

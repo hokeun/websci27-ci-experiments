@@ -1,0 +1,111 @@
+characteristicGroup,characteristic,characteristicUserSupplied,resultCount,activityCount,firstActivity,mostRecentActivity
+Physical,"Stream flow, instantaneous","Discharge, instantaneous",2556,1278,1971-10-05,2026-09-29
+Physical,"Height, gage","Gage height, above datum",2458,1229,2013-10-23,2026-11-04
+Nutrient,Phosphorus,"Phosphorus as phosphorus, water, unfiltered",1318,1318,1969-07-30,2026-10-06
+Nutrient,Organic Nitrogen,"Organic nitrogen as nitrogen, water, unfiltered",1312,1312,1969-07-30,2026-10-06
+Nutrient,Ammonia and ammonium,"Total ammonia (NH4+ and NH3) as ammonium, water, filtered",1256,1256,1971-10-05,2026-10-06
+Nutrient,Ammonia and ammonium,"Total ammonia (NH4+ and NH3) as nitrogen, water, filtered",1256,1256,1971-10-05,2026-10-06
+Nutrient,Inorganic nitrogen (nitrate and nitrite),"Nitrate plus nitrite as nitrogen, water, filtered",1225,1225,2013-10-23,2026-10-06
+Nutrient,Kjeldahl nitrogen,"Total ammonia (NH4+ and NH3) plus organic nitrogen as nitrogen, water, unfiltered",1224,1224,2013-10-23,2026-10-06
+Nutrient,"Nitrogen, mixed forms (NH3), (NH4), organic, (NO2) and (NO3)","Total nitrogen (nitrate + nitrite + total ammonia + organic nitrogen) as nitrogen, water, unfiltered, calculated",1224,1224,2013-10-23,2026-10-06
+Nutrient,Orthophosphate,"Orthophosphate as orthophosphate, water, filtered",1224,1224,2013-10-23,2026-10-06
+Nutrient,Orthophosphate,"Orthophosphate as phosphorus, water, filtered",1224,1224,2013-10-23,2026-10-06
+Information,Type of sample splitter,"Type of sample splitter, field",969,969,2013-10-23,2026-11-04
+Sediment,Suspended Sediment Concentration (SSC),Suspended sediment concentration,935,935,1952-04-05,2026-09-21
+Sediment,Suspended Sediment Load,Suspended sediment flux,935,935,1952-04-05,2026-09-21
+Information,Bottle or bag sampler material (construction),Bottle or bag sampler material (construction),934,934,2017-01-02,2026-11-04
+Information,NWIS lot number,"NWIS lot number, sulfuric acid, 4.5 normal (1:7), 1 milliliter, National Field Supply Service (NFSS) stock number Q438FLD",934,934,2017-01-02,2026-11-04
+Information,Type of filter,Type of filter,932,932,2017-01-02,2026-11-04
+Information,NWIS lot number,"NWIS lot number, vacuum tube, 10.5 milliliters, FCCVT (filtered, chilled, vacuum tube)",921,921,2017-01-02,2026-11-04
+Sediment,Suspended Sediment Mass,"Suspended sediment, dry mass, mass recovered from whole water sample",735,735,2018-09-18,2026-09-21
+Physical,Specific conductance,"Specific conductance, water, unfiltered, normalized to 25 degrees Celsius, laboratory",254,254,2022-07-20,2025-09-22
+Physical,Stream flow,Discharge,154,77,1952-04-05,1972-12-13
+Information,Number of sampling points,Number of sampling points,142,142,2013-10-23,2026-10-27
+Physical,Stream width measure,Width of stream,142,142,2013-10-23,2026-10-27
+Physical,Specific conductance,"Specific conductance, water, unfiltered, normalized to 25 degrees Celsius",122,122,1965-10-14,2014-05-07
+Physical,"Temperature, water","Temperature, water",121,121,1965-10-14,2014-05-07
+"Inorganics, Major, Non-metals","Acidity, (H+)","Hydrogen ion, water, unfiltered, calculated",109,109,1965-10-14,2014-05-07
+Physical,pH,"pH, water, unfiltered, field",109,109,1965-10-14,2014-05-07
+Information,Sampler nozzle diameter,Sampler nozzle diameter,103,103,2017-01-24,2026-10-27
+Information,Sampler nozzle material,Sampler nozzle material,103,103,2017-01-24,2026-10-27
+Physical,Total dissolved solids,"Dissolved solids, water, filtered",103,103,1965-10-14,1977-06-08
+"Inorganics, Major, Non-metals",Dissolved oxygen (DO),"Dissolved oxygen (DO), water, unfiltered",97,97,1965-10-14,2014-05-07
+"Inorganics, Major, Non-metals",Dissolved oxygen saturation,"Dissolved oxygen (DO) saturation, water, unfiltered",96,96,1965-10-14,2014-05-07
+Physical,Total dissolved solids,"Dissolved solids, water, filtered, dried at 180 degrees Celsius",96,96,1965-10-14,1973-06-19
+Physical,Total dissolved solids,"Dissolved solids flux, water, filtered",95,95,1968-10-24,1977-06-08
+Physical,"Temperature, air","Temperature, air",91,91,1969-10-02,2014-05-07
+Physical,Total solids,"Total solids, water, unfiltered, dried at 105 degrees Celsius",89,89,1969-07-30,1973-09-19
+Physical,Color,"Color, water, filtered",88,88,1969-07-30,1973-06-19
+Physical,Total suspended solids,"Suspended solids, water",88,88,1969-07-30,1973-06-19
+Nutrient,Nitrate,"Nitrate as nitrogen, water, unfiltered",70,70,1969-07-30,1977-06-08
+Nutrient,Ammonia and ammonium,"Total ammonia (NH4+ and NH3) as ammonium, water, unfiltered",64,64,1969-07-30,1977-06-08
+Nutrient,Ammonia and ammonium,"Total ammonia (NH4+ and NH3) as nitrogen, water, unfiltered",64,64,1969-07-30,1977-06-08
+Microbiological,Total Coliform,"Total coliforms, water, M-Endo MF method, immediate",48,48,1969-08-06,1973-06-19
+"Organics, Other",Phenols,"Phenolic compounds, water, unfiltered, recoverable",46,46,1969-08-06,1973-06-19
+Nutrient,Nitrate,"Nitrate as nitrogen, water, filtered",43,43,1965-10-14,1973-06-19
+"Inorganics, Major, Non-metals",Chloride,"Chloride, water, filtered",27,27,1965-10-14,1977-06-08
+"Inorganics, Major, Non-metals",Sulfate,"Sulfate, water, filtered",25,25,1965-10-14,1977-06-08
+"Inorganics, Major, Non-metals",Fluoride,"Fluoride, water, filtered",24,24,1965-10-14,1977-06-08
+Physical,"Hardness, Ca, Mg","Hardness as calcium carbonate, water",23,23,1965-10-14,1977-06-08
+Nutrient,Nitrate,"Nitrate as nitrate, water, filtered",21,21,1965-10-14,1973-06-19
+Physical,"Ice cover, floating or solid - severity (choice list)","Ice cover severity, floating or solid",20,20,2019-02-09,2026-02-24
+"Inorganics, Major, Non-metals",Bicarbonate,"Bicarbonate as bicarbonate, water, unfiltered, fixed endpoint (EP) (pH 4.5) titration, field",17,17,1965-10-14,1977-06-08
+"Inorganics, Major, Non-metals",Carbon dioxide,"Carbon dioxide, water, unfiltered",17,17,1965-10-14,1977-06-08
+"Inorganics, Major, Non-metals",Carbonate,"Carbonate as carbonate, water, unfiltered, fixed endpoint (EP) (pH 8.3) titration, field",17,17,1965-10-14,1977-06-08
+"Inorganics, Minor, Metals",Cadmium,"Cadmium, water, filtered",17,17,1969-10-02,1973-06-19
+"Inorganics, Minor, Metals",Copper,"Copper, water, filtered",17,17,1969-10-02,1973-06-19
+"Inorganics, Minor, Metals",Lead,"Lead, water, filtered",17,17,1969-10-02,1973-06-19
+"Inorganics, Minor, Metals",Nickel,"Nickel, water, filtered",17,17,1969-10-02,1973-06-19
+"Inorganics, Minor, Metals",Zinc,"Zinc, water, filtered",17,17,1969-10-02,1973-06-19
+"Inorganics, Minor, Non-metals",Arsenic,"Arsenic, water, filtered",17,17,1969-10-02,1973-06-19
+Physical,"Hardness, non-carbonate","Noncarbonate hardness as calcium carbonate, water, unfiltered, field",17,17,1965-10-14,1977-06-08
+"Inorganics, Minor, Metals",Chromium,"Chromium, water, unfiltered, recoverable",13,13,1969-10-02,1977-06-08
+"Inorganics, Major, Non-metals",Alkalinity,"Acid neutralizing capacity (ANC) as calcium carbonate, water, unfiltered, fixed endpoint (EP) (pH 4.5) titration, field",12,12,1968-10-24,1977-03-30
+"Inorganics, Minor, Metals",Barium,"Barium, water, filtered",12,12,1970-09-17,1973-06-19
+"Inorganics, Minor, Metals",Silver,"Silver, water, filtered",12,12,1970-09-17,1973-06-19
+"Inorganics, Minor, Non-metals",Cyanide,"Cyanide, water, unfiltered",12,12,1970-09-17,1973-06-19
+"Inorganics, Minor, Non-metals",Selenium,"Selenium, water, filtered",12,12,1970-09-17,1973-06-19
+Nutrient,Nitrite,"Nitrite as nitrite, water, filtered",12,12,1972-07-18,1973-06-19
+Nutrient,Nitrite,"Nitrite as nitrogen, water, filtered",12,12,1972-07-18,1973-06-19
+Nutrient,Nitrite,"Nitrite as nitrogen, water, unfiltered",12,12,1969-08-06,1977-06-08
+Nutrient,Inorganic nitrogen (nitrate and nitrite),"Nitrate plus nitrite as nitrogen, water, unfiltered",11,11,1973-09-19,1977-06-08
+"Inorganics, Major, Metals",Calcium,"Calcium, water, filtered",9,9,1974-03-12,1977-06-08
+"Inorganics, Major, Metals",Magnesium,"Magnesium, water, filtered",9,9,1974-03-12,1977-06-08
+"Inorganics, Minor, Metals",Chromium,"Chromium, water, filtered",9,9,1971-03-23,1973-06-19
+"Inorganics, Major, Metals",Sodium,"Sodium, water, filtered",8,8,1970-09-17,1977-06-08
+"Inorganics, Minor, Metals",Manganese,"Manganese, water, filtered",8,8,1970-09-17,1977-06-08
+Sediment,Suspended sediment particle size,"Suspended sediment, smaller than 0.0625 millimeters sieve diameter",8,8,2017-01-24,2024-01-30
+"Inorganics, Major, Metals",Potassium,"Potassium, water, filtered",7,7,1974-08-26,1977-06-08
+"Inorganics, Major, Metals",Sodium adsorption ratio [(Na)/(sq root of 1/2 Ca + Mg)],"Sodium adsorption ratio (SAR), water",7,7,1974-08-26,1977-06-08
+"Inorganics, Major, Metals","Sodium, percent total cations","Sodium fraction of cations, water",7,7,1974-08-26,1977-06-08
+"Inorganics, Major, Non-metals",Silica,"Silica as silicon dioxide, water, filtered",7,7,1974-08-26,1977-06-08
+"Inorganics, Minor, Metals",Iron,"Iron, water, filtered",7,7,1974-08-26,1977-06-08
+Physical,Total dissolved solids,"Dissolved solids, water, filtered, sum of constituents",7,7,1974-08-26,1977-06-08
+"Inorganics, Minor, Metals",Copper,"Copper, water, unfiltered, recoverable",5,5,1975-07-30,1977-06-08
+"Inorganics, Minor, Metals",Lead,"Lead, water, unfiltered, recoverable",5,5,1975-07-30,1977-06-08
+"Inorganics, Minor, Metals",Mercury,"Mercury, water, unfiltered, recoverable",5,5,1975-07-30,1977-06-08
+"Inorganics, Minor, Metals",Zinc,"Zinc, water, unfiltered, recoverable",5,5,1975-07-30,1977-06-08
+"Inorganics, Minor, Non-metals",Arsenic,"Arsenic, water, unfiltered",5,5,1975-07-30,1977-06-08
+Physical,"Biochemical oxygen demand, standard conditions","Biochemical oxygen demand (BOD), water, unfiltered, 5 days at 20 degrees Celsius",5,5,1975-07-30,1977-06-08
+Physical,Floating algae mat - severity (choice list),Floating algal mat severity,5,5,2017-10-03,2020-08-25
+Sediment,Suspended Sediment Mass,"Suspended sediment, larger than 0.063 millimeters sieve diameter, dry mass, mass recovered from whole water sample",5,5,2018-11-27,2024-01-30
+Sediment,Suspended Sediment Mass,"Suspended sediment, smaller than 0.063 millimeters sieve diameter, dry mass, mass recovered from whole water sample",5,5,2018-11-27,2024-01-30
+"Organics, Other",Organic carbon,"Total organic carbon (TOC), water, unfiltered",4,4,1975-07-30,1977-06-08
+Physical,Barometric pressure,"Barometric pressure (BP), uncorrected",4,4,2013-10-23,2014-05-07
+Physical,Velocity - stream,"Velocity of water, stream, at point",4,4,2013-11-20,2014-10-16
+Nutrient,Phosphorus,"Phosphorus as orthophosphate, water, unfiltered",3,3,1970-09-16,1972-08-23
+"Inorganics, Minor, Metals",Iron,"Iron, water, unfiltered",2,2,1965-10-14,1966-09-09
+"Inorganics, Minor, Metals",Manganese,"Manganese, water, unfiltered, recoverable",2,2,1965-10-14,1966-09-09
+"Inorganics, Minor, Metals",Mercury,"Mercury, water, filtered",2,2,1970-06-10,1970-08-18
+Nutrient,Nitrate,"Nitrate as nitrate, water, unfiltered",2,2,1972-03-22,1972-07-05
+Nutrient,Phosphate-phosphorus,"Phosphate as orthophosphate, water, unfiltered",2,2,1965-10-14,1966-09-09
+"Inorganics, Major, Metals",Calcium,"Calcium, water, unfiltered, recoverable",1,1,1973-09-19,1973-09-19
+"Inorganics, Major, Metals",Magnesium,"Magnesium, water, unfiltered, recoverable",1,1,1973-09-19,1973-09-19
+"Inorganics, Major, Non-metals",Fluoride,"Fluoride, water, unfiltered",1,1,1973-09-19,1973-09-19
+"Inorganics, Major, Non-metals",Hydroxide,"Hydroxide, water, filtered, inflection-point titration, field",1,1,2015-11-02,2015-11-02
+"Inorganics, Minor, Metals",Chromium(VI),"Chromium(VI) as chromium, water, filtered",1,1,1973-03-21,1973-03-21
+Microbiological,Fecal Coliform,"Fecal coliforms, water, M-FC MF method (0.45 micron filter)",1,1,1970-04-13,1970-04-13
+Nutrient,Phosphorus,"Phosphorus as phosphorus, water, filtered",1,1,1970-02-05,1970-02-05
+"Organics, Other",m-Ethyltoluene,"1-Ethyl-3-methylbenzene, water, unfiltered, recoverable",1,1,2024-07-23,2024-07-23
+"Organics, Other",o-Ethyltoluene,"2-Ethyltoluene, water, unfiltered, recoverable",1,1,2024-07-23,2024-07-23
+Physical,"Elevation, water surface, MSL","Elevation of water surface, reservoir, above datum",1,1,2023-02-28,2023-02-28

@@ -1,0 +1,13 @@
+{
+  "after_A_seal_sha256": "3bd8cc6cd1914746d339283cecf84e6eea63088c770abd6916a4c7161e7a8579",
+  "elapsed_interval_start_utc": "2026-12-10T04:12:29.268+00:00",
+  "records_ready_at_utc": "2026-12-10T04:13:22.415+00:00",
+  "elapsed_wall_seconds": 53.147,
+  "scope": "Time since A seal through reading prior source records, drafting and sealing native B inputs. Includes concurrent work on the unpaired archive; not a measure of operator labor or reader effort.",
+  "records_sha256": {
+    "bird-occupancy.json": "2d0461482c36f8c9e80f0918c22eb68235ed6fdd2c1f26af19ef9253c8b75753",
+    "field-spectra.json": "9ac943a2f157fefee9188ed563ef97498ac2cb039285a2513d1ecaf1c2913270",
+    "filtered-phosphorus.json": "fa3030223744536459cb6bedf424296c5e196befc0ca654359ce01e3c217eb3e",
+    "january-discharge.json": "aa7efc98e18d4a652024704eb2418172f995b9e3e11a0bc47f9e21669428ed99"
+  }
+}

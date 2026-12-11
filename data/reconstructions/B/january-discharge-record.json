@@ -1,0 +1,50 @@
+{
+  "case": "discharge",
+  "acquisition": {
+    "station": "USGS-02037500",
+    "time_series_id": "3995ee5508334084af0a1325f951eadf",
+    "variable": "Discharge, parameter 00060, daily mean 00003",
+    "unit": "ft^3/s"
+  },
+  "exchange": {
+    "catalog": "https://api.waterdata.usgs.gov/stac/v0/search?collection=daily&filter=monitoring_location_id%3D%27USGS-02037500%27",
+    "source": "https://api.waterdata.usgs.gov/stac-files/daily/USGS-02037500/USGS-02037500.parquet",
+    "date_window": "2024-01-01/2024-01-31 inclusive",
+    "selection": "As listed in usgs-daily-staging.json"
+  },
+  "storage": {
+    "input_sha256": "d2cb5327911b3f4f0a27f4eee93db4c31e71405b096afdb024c9197e2e2f5368",
+    "original_sha256": "e022033668d299f00b9d4eaba941abdc1d17e724875de2c01066e6454634678a",
+    "response_identity": {
+      "Content-Type": "application/vnd.apache.parquet",
+      "Last-Modified": "Wed, 09 Dec 2026 06:14:01 GMT",
+      "ETag": "\"fa2b4a89fa0656c5cf2008917f671d75\""
+    },
+    "historical_version": null,
+    "scope": "Contemporary Parquet delivery of the daily series. The service file and rows are identifiable now. No link pins the file used for the tutorial."
+  },
+  "analysis": {
+    "operation": "Arithmetic mean",
+    "filter": "Approved daily means in the date window for the recorded time series; check units and one value per day",
+    "denominator": "Number of approved daily mean rows",
+    "precision": "Official Statistics API standard reports three decimals; manuscript presents rounded values.",
+    "code": "scripts/stage_usgs_parquet.py, then scripts/replay_usgs.py discharge"
+  },
+  "added_evidence": [
+    {
+      "source": "https://api.waterdata.usgs.gov/stac-files/daily/USGS-02037500/USGS-02037500.parquet",
+      "receipt": "usgs-daily-parquet.json",
+      "establishes": "Second current input representation, including observed daily values, as an independently retrieved asset."
+    },
+    {
+      "source": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/schema?f=json",
+      "receipt": "usgs-daily-schema.json",
+      "establishes": "The last_modified field is the last record refresh, not a historical version key."
+    },
+    {
+      "source": "https://waterdata.usgs.gov/nwis/wys_rpt/?site_no=02037500&agency_cd=USGS&wy=2024",
+      "receipt": "usgs-water-year-summary.json",
+      "establishes": "Candidate historical water-year endpoint returned HTTP 403 in this environment."
+    }
+  ]
+}

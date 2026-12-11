@@ -1,0 +1,31 @@
+{
+  "case": "harvard-missing, exercise replay outside the paired comparison",
+  "acquisition": {
+    "dataset": "Harvard Forest Fisher Tower 15-minute meteorology",
+    "value": "airt, degrees Celsius",
+    "quality": "QA field retained in source; the taught missing count uses the value field."
+  },
+  "exchange": {
+    "source": "https://ndownloader.figshare.com/files/3701572",
+    "source_receipt": "data/reconstructions/B/harvard-teaching-archive.json"
+  },
+  "storage": {
+    "file_identifier": "Figshare file 3701572",
+    "archive_sha256": "a3dbe27743fa5f5a08ecc50acfe0843186b8911e1523430cfcf91e520ea30ea0",
+    "member": "NEON-DS-Met-Time-Series/HARV/FisherTower-Met/hf001-10-15min-m.csv"
+  },
+  "analysis": {
+    "timestamp_field": "datetime",
+    "first_local_timestamp": "2009-01-01T00:00",
+    "end_exclusive_local_timestamp": "2012-01-01T00:00",
+    "timezone": "America/New_York",
+    "end_of_day_suffix": "T24:00",
+    "end_of_day_handling": "Interpret as midnight of the following date.",
+    "value_field": "airt",
+    "missing_values": [
+      "",
+      "NA"
+    ],
+    "operation": "Count missing entries with and without rejecting local labels nonexistent under the stated time zone."
+  }
+}

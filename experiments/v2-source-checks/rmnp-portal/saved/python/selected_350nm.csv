@@ -1,0 +1,26 @@
+spectralSampleID,taxonID,wavelength_nm,reflectanceCondition,reflectance
+FSP_RMNP_20200706_2043,POTR5,350,top of foliage (sunward) on black reference,0.080564577
+FSP_RMNP_20200706_2107,PIEN,350,top of foliage (sunward) on black reference,0.08371425
+FSP_RMNP_20200706_2120,PICOL,350,top of foliage (sunward) on black reference,0.079269075
+FSP_RMNP_20200707_2038,PSME,350,top of foliage (sunward) on black reference,0.105232504
+FSP_RMNP_20200707_2058,PIPOS,350,top of foliage (sunward) on black reference,0.146153304
+FSP_RMNP_20200709_2016,POTR5,350,top of foliage (sunward) on black reference,0.082027375
+FSP_RMNP_20200709_2037,PIEN,350,top of foliage (sunward) on black reference,0.098716897
+FSP_RMNP_20200709_2050,PICOL,350,top of foliage (sunward) on black reference,0.05849961
+FSP_RMNP_20200709_2104,POTR5,350,top of foliage (sunward) on black reference,0.08626378
+FSP_RMNP_20200713_1117,PICOL,350,top of foliage (sunward) on black reference,0.062638833
+FSP_RMNP_20200713_1134,POTR5,350,top of foliage (sunward) on black reference,0.077448042
+FSP_RMNP_20200714_0910,PIFL2,350,top of foliage (sunward) on black reference,0.06265338
+FSP_RMNP_20200714_0927,PIPOS,350,top of foliage (sunward) on black reference,0.067897979
+FSP_RMNP_20200716_1134,PIPOS,350,top of foliage (sunward) on black reference,0.079808596
+FSP_RMNP_20200716_1149,PIFL2,350,top of foliage (sunward) on black reference,0.098076336
+FSP_RMNP_20200716_1202,PSME,350,top of foliage (sunward) on black reference,0.076137793
+FSP_RMNP_20200716_1215,POTR5,350,top of foliage (sunward) on black reference,0.075255363
+FSP_RMNP_20200720_1203,PIFL2,350,top of foliage (sunward) on black reference,0.087898259
+FSP_RMNP_20200720_1218,PIPOS,350,top of foliage (sunward) on black reference,0.06707861
+FSP_RMNP_20200720_1238,PSME,350,top of foliage (sunward) on black reference,0.067799178
+FSP_RMNP_20200720_1304,PICOL,350,top of foliage (sunward) on black reference,0.055214246
+FSP_RMNP_20200721_1214,ABLAL,350,top of foliage (sunward) on black reference,0.072754746
+FSP_RMNP_20200721_1230,PIEN,350,top of foliage (sunward) on black reference,0.067993847
+FSP_RMNP_20200721_1243,PICOL,350,top of foliage (sunward) on black reference,0.066558633
+FSP_RMNP_20200723_1526,PIPOS,350,top of foliage (sunward) on black reference,0.071611709

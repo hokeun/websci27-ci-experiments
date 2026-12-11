@@ -1,0 +1,5 @@
+claim_id,condition,response_scope,denominator_rows,computed_value,unit,versus_prose,versus_display,input_sha256,computation_receipt
+filtered-phosphorus,A,current observations; historical input unverified,1,1,count,differs,agrees,6435a425a6d84eba409af1e8edf083bc82718303d51423f07d133160ed813066,data/reconstructions/A/usgs-phosphorus-computation.json
+filtered-phosphorus,B,current observations; historical input unverified,1,1,count,differs,agrees,6435a425a6d84eba409af1e8edf083bc82718303d51423f07d133160ed813066,data/reconstructions/B/usgs-phosphorus-computation.json
+january-discharge,A,current observations; historical input unverified,31,15787.097,ft^3/s,differs,agrees,d1f3c78b22abae75551b02bcd7e172dfa53113e63613916523720daba095ef05,data/reconstructions/A/usgs-discharge-computation.json
+january-discharge,B,current observations; historical input unverified,31,15787.097,ft^3/s,differs,agrees,d2cb5327911b3f4f0a27f4eee93db4c31e71405b096afdb024c9197e2e2f5368,data/reconstructions/B/usgs-discharge-computation.json

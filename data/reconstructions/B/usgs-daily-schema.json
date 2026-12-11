@@ -1,0 +1,12 @@
+{
+  "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/schema?f=json",
+  "started_at": "2026-12-10T02:58:19+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/schema+json; charset=utf-8"
+  },
+  "sha256": "1063a4f64b76a41ebd79cf349a4a2e3a6f629c4eb86334f88d3f9eaf32678d9d",
+  "bytes": 5213,
+  "local_file": "raw/B/daily-schema.json",
+  "finished_at": "2026-12-10T02:58:19+00:00"
+}

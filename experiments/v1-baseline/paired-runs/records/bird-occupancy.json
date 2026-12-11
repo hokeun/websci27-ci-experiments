@@ -1,0 +1,35 @@
+{
+  "case_id": "bird-occupancy",
+  "prior_answer_free_record": "data/reconstructions/B/bird-occupancy-record.json",
+  "prior_record_sha256": "a96ab0ee8a804dd68866bac2d897bb56c0ad40fb898553591edfac321bc0fbfd",
+  "acquisition": {
+    "product": "DP1.10003.001, Breeding landbird point counts",
+    "population": "Tutorial's published site list",
+    "variables": "brd_perpoint, brd_countdata, focal species Melanerpes carolinus",
+    "quality_policy": "Practical surveys with OK flag; species-rank identifications; 2017 onward"
+  },
+  "exchange": {
+    "provider_route": "https://data.neonscience.org/data-products/DP1.10003.001/RELEASE-2026",
+    "selection": "Basic package for the site list in the tutorial."
+  },
+  "acquisition_receipt": "data/reconstructions/A/neon-birds-month.json",
+  "input_sha256": null,
+  "historical_identifier": "10.48443/v6hs-mx57",
+  "analysis": {
+    "operation": "RPresence::occMod(data = site-year pao, model = list(psi ~ 1, p ~ 1), type = \"so\"). Report psi (occupancy), separately from p (conditional detection).",
+    "denominator": "Sites and survey years in the valid detection history",
+    "output_unit": "fraction"
+  },
+  "added_sources": [
+    {
+      "source": "https://api.datacite.org/dois/10.48443/v6hs-mx57",
+      "receipt": "neon-bird-release-record.json",
+      "establishes": "Release and registered coverage dates, without a retrievable public cache."
+    },
+    {
+      "source": "https://api.github.com/repos/NEONScience/NEON-Data-Skills/contents/tutorials/R/biodiversity/bird-occupancy-modelling",
+      "receipt": "neon-bird-tutorial-assets.json",
+      "establishes": "Top-level source listing shows code and figures, without the local RData cache."
+    }
+  ]
+}

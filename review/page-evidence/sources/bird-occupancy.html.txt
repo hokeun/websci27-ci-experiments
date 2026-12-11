@@ -1,0 +1,31 @@
+<h3>Displaying Results</h3>
+<p>Now that we have a model, we can examine our estimated values. We can use the <code>print_one_site_estimates()</code> function to retrieve our estimates, and then do some light data wrangling to shape the results into a presentable table.</p>
+<pre><code>ests &lt;- as.data.frame(print_one_site_estimates(mod = birds_occupancy_simple))
+
+
+
+#Rename some values for readability
+
+ests &lt;- ests[1:2,] %&gt;% 
+  mutate(parm = c(&quot;psi&quot;, &quot;p&quot;)) %&gt;% 
+  select(parm, est, se, lower, upper) %&gt;% 
+  rename(., 
+    c(
+      Parameter = parm,
+      Estimate = est,
+      SE = se, # Standard Error
+      L95 = lower, #95% Confidence Interval - Lower Boundary
+      U95 = upper #95% Confidence Interval - Upper Boundary
+    )
+  ) %&gt;% 
+  `rownames&lt;-`(seq_len(nrow(ests[1:2,])))
+
+
+
+ests
+
+##   Parameter  Estimate         SE       L95       U95
+## 1       psi 0.4681362 0.07279173 0.3316722 0.6095392
+## 2         p 0.8604286 0.02643372 0.8001831 0.9046737
+</code></pre>
+<p>From these results, we see that <em>Melanerpes carolinus</em> has an estimated <strong>occupancy probability (ψ) of about 0.47</strong>. This means that if you randomly select a NEON site, there is roughly a 47% chance that the species can be found at that site—equivalently, the species is present at about 47% of NEON sites in this dataset. We can see that if we overlay a range map for <em>Melanerpes carolinus</em>, it covers roughly half of NEON sites.</p>

@@ -1,0 +1,14 @@
+{
+  "url": "https://api.github.com/repos/DOI-USGS/dataRetrieval/contents/vignettes",
+  "started_at": "2026-12-10T02:58:19+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Last-Modified": "Sun, 06 Dec 2026 18:24:51 GMT",
+    "ETag": "\"ae617d87072e77cac17b838f33212b57ee20d2b2\""
+  },
+  "sha256": "7d8cef6d585c8b0f9a31f627eb99fcf0ca6b0a89521067bee38c5e98677f3e38",
+  "bytes": 26174,
+  "local_file": "raw/B/usgs-vignette-assets.json",
+  "finished_at": "2026-12-10T02:58:20+00:00"
+}

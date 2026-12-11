@@ -1,0 +1,12 @@
+{
+  "url": "https://api.waterdata.usgs.gov/samples-data/summary/USGS-04183500?mimeType=text%2Fcsv",
+  "started_at": "2026-12-10T02:52:24+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "text/csv; charset=utf-8"
+  },
+  "sha256": "0987fc127dc34c20ee5c2232670f311b1f1403b1a7631c4e19bc02a5caa11188",
+  "bytes": 13647,
+  "local_file": "raw/A/phosphorus-summary.csv",
+  "finished_at": "2026-12-10T02:52:25+00:00"
+}

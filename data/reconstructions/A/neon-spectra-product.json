@@ -1,0 +1,12 @@
+{
+  "url": "https://data.neonscience.org/api/v0/products/DP1.30012.001",
+  "started_at": "2026-12-10T02:52:24+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "sha256": "73ea005f9c45c2f5dc99b83f90ef42fe243ad4c94942d710365abbf7de37534a",
+  "bytes": 14680,
+  "local_file": "raw/A/spectra-product.json",
+  "finished_at": "2026-12-10T02:52:24+00:00"
+}

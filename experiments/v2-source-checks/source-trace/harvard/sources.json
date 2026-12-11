@@ -1,0 +1,46 @@
+{
+  "archive": {
+    "title": "NEON Spatio-temporal Teaching Data Subset",
+    "authors": ["NEON Data Skills Teaching Data Subsets", "Leah Wasser", "Megan A. Jones"],
+    "version": 10,
+    "doi": "10.6084/m9.figshare.2009586.v10",
+    "published_at": "2016-10-31T21:25:20Z",
+    "file_id": 3701572,
+    "file_name": "NEON-DS-Met-Time-Series.zip",
+    "url": "https://ndownloader.figshare.com/files/3701572",
+    "retrieved_at_utc": "2026-12-10T17:14:55Z",
+    "bytes": 10507719,
+    "sha256": "a3dbe27743fa5f5a08ecc50acfe0843186b8911e1523430cfcf91e520ea30ea0",
+    "metadata_url": "https://api.figshare.com/v2/articles/2009586/versions/10",
+    "metadata_retrieved_at_utc": "2026-12-10T17:16:02Z",
+    "metadata_sha256": "4b75f7d7b2f897241398b685a6a9812c4c30d42b1ea7a4203ba700c6badc2437",
+    "directory": "NEON-DS-Met-Time-Series/HARV/FisherTower-Met/",
+    "members": {
+      "station": {"name": "hf001-10-15min-m.csv", "sha256": "9d94898dfedfba2aa69a46fbbecd6f15fc176a3fbc687c9b3857d63563ff3b51"},
+      "subset": {"name": "Met_HARV_15min_2009_2011.csv", "sha256": "80ac8fe2a21ee2079a77c3ece134ae78aed23baa18ae4b8f207ddafaf4354bbc"},
+      "dictionary": {"name": "hf001-10-15min-m_Metadata.txt", "sha256": "ea64aa8e1b1f966ddf8dd2271aae9525969fc149bd6f34f25b1c3cba3eaa1d8d"}
+    }
+  },
+  "lesson": {
+    "authors": ["Megan A. Jones", "Marisa Guarinello", "Courtney Soderberg", "Leah A. Wasser"],
+    "url": "https://www.neonscience.org/resources/learning-hub/tutorials/dc-subset-data-no-data-values-r",
+    "captured_at_utc": "2026-12-10T02:45:40Z",
+    "sha256": "b588327661ecf4e66a736e496401ad7c133f85fd3ea44c0eac96a6301603549c",
+    "sections": ["Import Timeseries Data", "Subset by Date", "NoData Values Can Impact Calculations"],
+    "parser_format": "%Y-%m-%dT%H:%M",
+    "timezone": "America/New_York"
+  },
+  "station_methods": {
+    "title": "Fisher Meteorological Station at Harvard Forest since 2001",
+    "authors": ["Emery Boose", "Mark VanScoy"],
+    "archive_id": "HF001 v35, knb-lter-hfr.1.35",
+    "doi": "10.6073/pasta/00eae8d70316abe9b27a18760093d3fb",
+    "url": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=HF001",
+    "retrieved_at_utc": "2026-12-10T17:17:22Z",
+    "sha256": "bbd0599ec883345ada09a11a87222526b58805867f35a41914d99322a342aa77",
+    "section": "Methods, Observation periods",
+    "interval_label": "end of each 15-minute interval",
+    "time_basis": "Eastern Standard Time (UTC-05:00 year-round)",
+    "station_data_license": "CC0-1.0"
+  }
+}

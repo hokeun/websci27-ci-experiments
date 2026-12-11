@@ -1,0 +1,5 @@
+claim_id,status,value,unit,script,input_sha256,environment,note
+field-spectra,blocked,,,data/reconstructions/A/neon-spectra-month.json,,CPython 3.12.0,Product metadata resolves RMNP July 2020. Official month request returned HTTP 403. No NEON token was available.
+bird-occupancy,blocked,,,data/reconstructions/A/neon-birds-month.json,,CPython 3.12.0,Product metadata resolves release coverage. First selected site-month request returned HTTP 403 with no available NEON token. The cached bird_counts.RData is a local path.
+filtered-phosphorus,blocked,,,data/reconstructions/A/usgs-phosphorus-computation.json,,CPython 3.12.0,Current result rows could be counted. Tutorial retains no historical observation response.
+january-discharge,blocked,,,data/reconstructions/A/usgs-discharge-computation.json,,CPython 3.12.0,Current approved daily observations could be averaged. A source version of the original input rows was not supplied with the tutorial.

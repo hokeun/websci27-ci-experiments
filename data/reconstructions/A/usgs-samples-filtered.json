@@ -1,0 +1,12 @@
+{
+  "url": "https://api.waterdata.usgs.gov/samples-data/results/narrow?mimeType=text%2Fcsv&monitoringLocationIdentifier=USGS-04183500&characteristicUserSupplied=Phosphorus%20as%20phosphorus%2C%20water%2C%20filtered",
+  "started_at": "2026-12-10T02:52:24+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "text/csv; charset=utf-8"
+  },
+  "sha256": "6435a425a6d84eba409af1e8edf083bc82718303d51423f07d133160ed813066",
+  "bytes": 1987,
+  "local_file": "raw/A/phosphorus-filtered.csv",
+  "finished_at": "2026-12-10T02:52:27+00:00"
+}

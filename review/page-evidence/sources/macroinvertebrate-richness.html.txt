@@ -1,0 +1,26 @@
+<h4>Alpha diversity is average local richness.</h4>
+<p>Order q = 0 alpha diversity calculated for our dataset returns a mean local richness (i.e., species counts) of ~30 taxa per sample across the entire data set.</p>
+<pre><code># Here we use vegan::renyi to calculate Hill numbers
+
+# If hill = FALSE, the function returns an entropy
+
+# If hill = TRUE, the function returns the exponentiated
+
+# entropy. In other words:
+
+# exp(renyi entropy) = Hill number = &quot;species equivalent&quot;
+
+
+
+# Note that for this function, the &quot;scales&quot; argument 
+
+# determines the order of q used in the calculation
+
+
+
+table_sample_by_taxon_density_wide %&gt;%
+  vegan::renyi(scales = 0, hill = TRUE) %&gt;%
+  mean()
+
+## [1] 30.17635
+</code></pre>

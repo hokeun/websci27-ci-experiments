@@ -1,0 +1,48 @@
+{
+  "type": "retrospective selection sensitivity",
+  "scenarios": 64,
+  "uncertain_ids_in_mask_order": [
+    "neon-data-viz-lidar-co13flood-r",
+    "neon-dc-multiband-rasters-r",
+    "neon-eddy-diel-cycle",
+    "neon-raster-data-r",
+    "neon-select-pixels-compare-spectral-signatures-r",
+    "neon-tm-disturbance-events-co13flood"
+  ],
+  "original_neon_main": [
+    "neon-explore-field-spectra",
+    "neon-bird-occupancy-modelling",
+    "neon-aop-gee-random-forest-classification",
+    "neon-new-features-2025",
+    "neon-aquatic-diversity-macroinvertebrates",
+    "neon-dc-subset-data-no-data-values-r"
+  ],
+  "original_usgs_main": [
+    "usgs-samples_data",
+    "usgs-daily_data_statistics",
+    "usgs-dataretrieval"
+  ],
+  "original_paired": [
+    "neon-explore-field-spectra",
+    "neon-bird-occupancy-modelling",
+    "usgs-samples_data",
+    "usgs-daily_data_statistics"
+  ],
+  "scenarios_by_number_of_original_neon_tutorials_retained": {
+    "4": 16,
+    "5": 32,
+    "6": 16
+  },
+  "distinct_neon_draws": 4,
+  "scenarios_with_original_four_paired_cases": 64,
+  "possible_new_neon_tutorials": [
+    "neon-eddy-diel-cycle",
+    "neon-tm-disturbance-events-co13flood"
+  ],
+  "input_sha256": {
+    "data/frames/candidates.csv": "1ca326e36410099bec200320357b75669aecc6e0e7d5805241242642c980b9ea",
+    "data/discovery_units.csv": "bfb130806903a5dc7db174aaeeeda598f081eb1e467b92430cd1a94f25f08097",
+    "results/ranked_frame.csv": "6e53ee8904ece591d10c77359dc019bb2a5a4527479aec956b187712a8ba0dc8",
+    "scripts/audit.py": "46af660ea691e4edd8e3db1e13b7e22bde2bf2c27eb993727f9ef41b634a3661"
+  }
+}

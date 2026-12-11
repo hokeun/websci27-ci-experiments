@@ -1,0 +1,12 @@
+{
+  "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/daily/items?monitoring_location_id=USGS-02037500&parameter_code=00060&statistic_id=00003&datetime=2024-01-01%2F2024-01-31&f=json&limit=100",
+  "started_at": "2026-12-10T02:52:24+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8"
+  },
+  "sha256": "d1f3c78b22abae75551b02bcd7e172dfa53113e63613916523720daba095ef05",
+  "bytes": 15559,
+  "local_file": "raw/A/daily-discharge.json",
+  "finished_at": "2026-12-10T02:52:25+00:00"
+}

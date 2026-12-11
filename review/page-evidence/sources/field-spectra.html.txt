@@ -1,0 +1,14 @@
+<p>We can see there are 7 different species represented. We can get the count of each of the taxonIDs as follows. The <code>filter(wavelength == 350)</code> makes it so that we are not counting all 426 bands for each sample.</p>
+<pre><code>spectra_top_black %&gt;% 
+  filter(wavelength == 350) %&gt;% 
+  count(taxonID, sort = TRUE)
+
+##   taxonID n
+## 1   PICOL 5
+## 2   PIPOS 5
+## 3   POTR5 5
+## 4    PIEN 3
+## 5   PIFL2 3
+## 6    PSME 3
+## 7   ABLAL 1
+</code></pre>

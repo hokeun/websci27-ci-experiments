@@ -1,0 +1,246 @@
+{
+  "analysis_date": "2026-12-10",
+  "station_change": "https://github.com/DOI-USGS/dataRetrieval/commit/dcbef26e19a54f5f5d3b2418ed51925c5d0d9d79",
+  "vignettes": [
+    {
+      "label": "Early discharge query",
+      "ref": "a21564b2d3c7cd16bd8b1d2079702857ea2fadcc",
+      "path": "vignettes/daily_data_statistics.Rmd",
+      "lines": {
+        "station_assignment": 29,
+        "query": [
+          145,
+          152
+        ],
+        "printed_object": 154,
+        "sentence": 158
+      },
+      "git_blob": "3d48a1555847551b104582653b2920c989d45e20",
+      "kind": "station",
+      "station_id": "USGS-05428500",
+      "raw_url": "https://raw.githubusercontent.com/DOI-USGS/dataRetrieval/a21564b2d3c7cd16bd8b1d2079702857ea2fadcc/vignettes/daily_data_statistics.Rmd",
+      "source_page": "https://github.com/DOI-USGS/dataRetrieval/blob/a21564b2d3c7cd16bd8b1d2079702857ea2fadcc/vignettes/daily_data_statistics.Rmd#L158",
+      "file": "inputs/a21564b2-daily_data_statistics.Rmd",
+      "sha256": "7233fe9ac14cb17af6d39fae876b70246f674f5fb4f3e8ae8d0727a0b3dea65b",
+      "retrieved_at_utc": "2026-12-10T17:15:12+00:00",
+      "commit": "a21564b2d3c7cd16bd8b1d2079702857ea2fadcc",
+      "commit_date_utc": "2026-02-10T21:01:33Z",
+      "author_date_utc": "2026-02-10T21:01:33Z",
+      "license": "CC0",
+      "package_description": "https://raw.githubusercontent.com/DOI-USGS/dataRetrieval/a21564b2d3c7cd16bd8b1d2079702857ea2fadcc/DESCRIPTION",
+      "time_window": [
+        "2024-01-01",
+        "2024-01-31"
+      ],
+      "parameter": "00060",
+      "unit": "ft^3/s"
+    },
+    {
+      "label": "Station-changing source revision",
+      "ref": "dcbef26e19a54f5f5d3b2418ed51925c5d0d9d79",
+      "path": "vignettes/daily_data_statistics.Rmd",
+      "lines": {
+        "station_assignment": 29,
+        "query": [
+          190,
+          197
+        ],
+        "printed_object": 199,
+        "sentence": 203
+      },
+      "git_blob": "47b36adabc87b47156f6eab62afe5d76b9c82fb5",
+      "kind": "station",
+      "station_id": "USGS-02037500",
+      "raw_url": "https://raw.githubusercontent.com/DOI-USGS/dataRetrieval/dcbef26e19a54f5f5d3b2418ed51925c5d0d9d79/vignettes/daily_data_statistics.Rmd",
+      "source_page": "https://github.com/DOI-USGS/dataRetrieval/blob/dcbef26e19a54f5f5d3b2418ed51925c5d0d9d79/vignettes/daily_data_statistics.Rmd#L203",
+      "file": "inputs/dcbef26e-daily_data_statistics.Rmd",
+      "sha256": "213f69ea528f40602de92153b07328b8f9458b0a0944001dcf0b772a85862934",
+      "retrieved_at_utc": "2026-12-10T17:15:14+00:00",
+      "commit": "dcbef26e19a54f5f5d3b2418ed51925c5d0d9d79",
+      "commit_date_utc": "2026-02-12T17:53:11Z",
+      "author_date_utc": "2026-02-12T17:53:11Z",
+      "license": "CC0",
+      "package_description": "https://raw.githubusercontent.com/DOI-USGS/dataRetrieval/dcbef26e19a54f5f5d3b2418ed51925c5d0d9d79/DESCRIPTION",
+      "time_window": [
+        "2024-01-01",
+        "2024-01-31"
+      ],
+      "parameter": "00060",
+      "unit": "ft^3/s"
+    },
+    {
+      "label": "Published discharge source at tagged version",
+      "ref": "v2.7.27",
+      "path": "vignettes/daily_data_statistics.Rmd",
+      "lines": {
+        "station_assignment": 36,
+        "query": [
+          271,
+          278
+        ],
+        "printed_object": 280,
+        "sentence": 283
+      },
+      "git_blob": "7ee0fa9fb19f0de3be794a8a885473bd4ee5d595",
+      "kind": "station",
+      "station_id": "USGS-02037500",
+      "raw_url": "https://raw.githubusercontent.com/DOI-USGS/dataRetrieval/v2.7.27/vignettes/daily_data_statistics.Rmd",
+      "source_page": "https://github.com/DOI-USGS/dataRetrieval/blob/v2.7.27/vignettes/daily_data_statistics.Rmd#L283",
+      "file": "inputs/v2.7.27-daily_data_statistics.Rmd",
+      "sha256": "a08c29b3ba6a5b95b043e5ba85bfcaefe739bfce82922eb1fc0f50c206a35efa",
+      "retrieved_at_utc": "2026-12-10T17:15:15+00:00",
+      "commit": "85aac6aa9bfd3f2eb98cbdaf4612b3a97d11d34a",
+      "commit_date_utc": "2026-10-13T14:38:17Z",
+      "author_date_utc": "2026-10-13T14:38:17Z",
+      "license": "CC0",
+      "package_description": "https://raw.githubusercontent.com/DOI-USGS/dataRetrieval/v2.7.27/DESCRIPTION",
+      "time_window": [
+        "2024-01-01",
+        "2024-01-31"
+      ],
+      "parameter": "00060",
+      "unit": "ft^3/s"
+    },
+    {
+      "label": "Inline phosphorus count and adjoining prose",
+      "ref": "3b634aa9d5d96ed85dc8899874fb8b377de891fa",
+      "path": "vignettes/samples_data.Rmd",
+      "lines": {
+        "station_assignment": 119,
+        "site_summary": 121,
+        "display": [
+          128,
+          135
+        ],
+        "sentence": 138,
+        "next_query": [
+          143,
+          145
+        ]
+      },
+      "git_blob": "1e3f3af19394d1fca0c756285294b1e00c021d11",
+      "kind": "fraction",
+      "station_id": "USGS-04183500",
+      "raw_url": "https://raw.githubusercontent.com/DOI-USGS/dataRetrieval/3b634aa9d5d96ed85dc8899874fb8b377de891fa/vignettes/samples_data.Rmd",
+      "source_page": "https://github.com/DOI-USGS/dataRetrieval/blob/3b634aa9d5d96ed85dc8899874fb8b377de891fa/vignettes/samples_data.Rmd#L138",
+      "file": "inputs/3b634aa9-samples_data.Rmd",
+      "sha256": "3533dd53f86dcd1aeb18e00e27559e141b3caa7fe7125a8305cb3930aeec7b14",
+      "retrieved_at_utc": "2026-12-10T17:15:16+00:00",
+      "commit": "3b634aa9d5d96ed85dc8899874fb8b377de891fa",
+      "commit_date_utc": "2026-10-08T17:42:12Z",
+      "author_date_utc": "2026-10-08T14:54:04Z",
+      "license": "CC0",
+      "package_description": "https://raw.githubusercontent.com/DOI-USGS/dataRetrieval/3b634aa9d5d96ed85dc8899874fb8b377de891fa/DESCRIPTION",
+      "time_window": "all available dates",
+      "unit": "resultCount (results)",
+      "characteristic": "Phosphorus as phosphorus, water, unfiltered"
+    }
+  ],
+  "daily_responses": [
+    {
+      "station_id": "USGS-05428500",
+      "station_name": "Yahara River at East Main Street at Madison, Wisconsin",
+      "station_record": "https://waterdata.usgs.gov/monitoring-location/USGS-05428500/",
+      "file": "inputs/current-yahara.json",
+      "source_url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-05428500&parameter_code=00060&statistic_id=00003&time=2024-01-01%2F2024-01-31&limit=100",
+      "source_response_utc": "2026-12-10T16:51:35.458173Z",
+      "time_series_id": "d499cef948c547a58bec047dcf3e330b",
+      "time_window": [
+        "2024-01-01",
+        "2024-01-31"
+      ],
+      "unit": "ft^3/s",
+      "parameter_code": "00060",
+      "statistic_id": "00003",
+      "approval_status": "Approved",
+      "sha256": "e008cd3c490392f9f79ab365f670f0988d5bdf0d543964dd4427b1d0d365a58c"
+    },
+    {
+      "station_id": "USGS-02037500",
+      "station_name": "James River near Richmond, Virginia",
+      "station_record": "https://waterdata.usgs.gov/monitoring-location/USGS-02037500/",
+      "file": "inputs/current-james.json",
+      "source_url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-02037500&parameter_code=00060&statistic_id=00003&time=2024-01-01%2F2024-01-31&limit=100",
+      "source_response_utc": "2026-12-10T16:52:50.268671Z",
+      "time_series_id": "3995ee5508334084af0a1325f951eadf",
+      "time_window": [
+        "2024-01-01",
+        "2024-01-31"
+      ],
+      "unit": "ft^3/s",
+      "parameter_code": "00060",
+      "statistic_id": "00003",
+      "approval_status": "Approved",
+      "sha256": "989f83cb87ebe63b1a0aae44158e4f4e4a5d5e58771b0fb5ffc51846b7e2058b"
+    }
+  ],
+  "renderings": [
+    {
+      "role": "frozen audit",
+      "station_id": "USGS-04183500",
+      "time_window": "all available dates",
+      "unit": "resultCount (results)",
+      "source_url": "https://water.code-pages.usgs.gov/dataRetrieval/articles/samples_data.html",
+      "retrieved_at_utc": "2026-12-10T02:45:50+00:00",
+      "source_html_sha256": "675dee8c39472b3251d65f2b62eb5fe9f59433a3f1a036d14439703cb2484988",
+      "source_paragraph_line": 192,
+      "table_id": "htmlwidget-ac96cb3ee4656e2e9ec3",
+      "file": "inputs/maumee-frozen-table.csv",
+      "sha256": "6539804d2b1c8607d3599c452ddc9e2b4b30c7b8796f7a889a9ef79f84ed1bf1",
+      "fields": "all 110 table rows and all seven columns in their displayed order"
+    },
+    {
+      "role": "alternate rendering of same tutorial",
+      "station_id": "USGS-04183500",
+      "time_window": "all available dates",
+      "unit": "resultCount (results)",
+      "source_url": "https://doi-usgs.github.io/dataRetrieval/articles/samples_data.html",
+      "retrieved_at_utc": "2026-12-10T04:09:32+00:00",
+      "source_html_sha256": "5698a712ee9966e5586fa1f3dddbb895925fc7cba9e87534fd62f34a3012573d",
+      "source_paragraph_line": 191,
+      "table_id": "htmlwidget-ac96cb3ee4656e2e9ec3",
+      "file": "inputs/maumee-alternate-table.csv",
+      "sha256": "d1695d721beb118b3b49b51c14efa7821d55b403089724e4f369e1d7f751f247",
+      "fields": "all 110 table rows and all seven columns in their displayed order"
+    }
+  ],
+  "rendering_receipt": "experiments/v1-baseline/renderings/phosphorus.json",
+  "separate_samples_service": [
+    {
+      "station_id": "USGS-04183500",
+      "characteristic": "Phosphorus as phosphorus, water, filtered",
+      "time_window": "all available dates",
+      "unit": "distinct Result_MeasureIdentifier",
+      "file": "experiments/v1-baseline/paired-runs/inputs/maumee-filtered.csv",
+      "path_base": "artifact root",
+      "source_url": "https://api.waterdata.usgs.gov/samples-data/results/narrow?mimeType=text%2Fcsv&monitoringLocationIdentifier=USGS-04183500&characteristicUserSupplied=Phosphorus%20as%20phosphorus%2C%20water%2C%20filtered",
+      "retrieved_at_utc": "2026-12-10T02:52:27+00:00",
+      "raw_sha256": "6435a425a6d84eba409af1e8edf083bc82718303d51423f07d133160ed813066",
+      "file_sha256": "5cbf3df8d8a7a8dd219ccb2fb1ea7df7a23cd2cdab25066b857d143116169f31",
+      "fields": "all returned rows, four fields retained in original order"
+    },
+    {
+      "station_id": "USGS-04183500",
+      "characteristic": "Phosphorus as phosphorus, water, unfiltered",
+      "time_window": "all available dates",
+      "unit": "distinct Result_MeasureIdentifier",
+      "file": "experiments/v1-baseline/paired-runs/inputs/maumee-unfiltered.csv",
+      "path_base": "artifact root",
+      "source_url": "https://api.waterdata.usgs.gov/samples-data/results/narrow?mimeType=text%2Fcsv&monitoringLocationIdentifier=USGS-04183500&characteristicUserSupplied=Phosphorus%20as%20phosphorus%2C%20water%2C%20unfiltered",
+      "retrieved_at_utc": "2026-12-10T02:58:29+00:00",
+      "raw_sha256": "1db3ed3e7915ca1409c0df50e9c9d4363523e0d9bea98afc0f3f690f31437364",
+      "file_sha256": "777f18049c0834f17e8685341cacafc500e7e2ac1d293c0236d2d28d77d6e43d",
+      "fields": "all returned rows, four fields retained in original order"
+    }
+  ],
+  "station_edit": {
+    "source_url": "https://api.github.com/repos/DOI-USGS/dataRetrieval/commits/dcbef26e19a54f5f5d3b2418ed51925c5d0d9d79",
+    "retrieved_at_utc": "2026-12-10T17:20:09+00:00",
+    "source_response_sha256": "2c2beda38f9f8fa3ae813fd2e63955620294d2f9e8660f46d112dec180232f08",
+    "revision": "dcbef26e19a54f5f5d3b2418ed51925c5d0d9d79",
+    "parent": "a21564b2d3c7cd16bd8b1d2079702857ea2fadcc",
+    "path": "vignettes/daily_data_statistics.Rmd",
+    "result_git_blob": "47b36adabc87b47156f6eab62afe5d76b9c82fb5",
+    "station_hunk": "@@ -26,7 +26,7 @@ library(ggplot2)\n library(tidyr)\n library(dplyr)\n \n-site1 <- \"USGS-05428500\"\n+site1 <- \"USGS-02037500\"\n ```\n \n ## Fetching day-of-year and month-of-year statistics"
+  }
+}

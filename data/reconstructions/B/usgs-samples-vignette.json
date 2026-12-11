@@ -1,0 +1,13 @@
+{
+  "url": "https://raw.githubusercontent.com/DOI-USGS/dataRetrieval/main/vignettes/samples_data.Rmd",
+  "started_at": "2026-12-10T03:03:53+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "text/plain; charset=utf-8",
+    "ETag": "\"39e1158ff1494a0339225aa6009dde71324cbc9d437e32d53a199b50fdfca2b8\""
+  },
+  "sha256": "3533dd53f86dcd1aeb18e00e27559e141b3caa7fe7125a8305cb3930aeec7b14",
+  "bytes": 15295,
+  "local_file": "raw/B/samples-vignette.Rmd",
+  "finished_at": "2026-12-10T03:03:53+00:00"
+}

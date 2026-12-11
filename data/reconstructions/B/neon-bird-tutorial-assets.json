@@ -1,0 +1,14 @@
+{
+  "url": "https://api.github.com/repos/NEONScience/NEON-Data-Skills/contents/tutorials/R/biodiversity/bird-occupancy-modelling",
+  "started_at": "2026-12-10T02:58:18+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Last-Modified": "Sun, 25 Oct 2026 22:15:44 GMT",
+    "ETag": "\"6304c5cf75fca4331fd262d2f1b2e5ef03505dbc\""
+  },
+  "sha256": "a5eb47a5cb3088b94c6b106a1403759701992a5e7864a03ac20727a2edf0718d",
+  "bytes": 5872,
+  "local_file": "raw/B/neon-bird-assets.json",
+  "finished_at": "2026-12-10T02:58:19+00:00"
+}

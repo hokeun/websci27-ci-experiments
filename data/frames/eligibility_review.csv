@@ -1,0 +1,7 @@
+unit_id,source_url,original_eligibility,original_draw,author_review_status,confirmation_date,author_correction
+neon-eddy-diel-cycle,https://www.neonscience.org/resources/learning-hub/tutorials/eddy-diel-cycle,unknown,excluded,source_reviewed,2026-12-10,
+neon-tm-disturbance-events-co13flood,https://www.neonscience.org/resources/learning-hub/tutorials/tm-disturbance-events-co13flood,unknown,excluded,source_reviewed,2026-12-10,
+neon-dc-multiband-rasters-r,https://www.neonscience.org/resources/learning-hub/tutorials/dc-multiband-rasters-r,unknown,excluded,source_reviewed,2026-12-10,
+neon-raster-data-r,https://www.neonscience.org/resources/learning-hub/tutorials/raster-data-r,unknown,excluded,source_reviewed,2026-12-10,
+neon-select-pixels-compare-spectral-signatures-r,https://www.neonscience.org/resources/learning-hub/tutorials/select-pixels-compare-spectral-signatures-r,unknown,excluded,source_reviewed,2026-12-10,
+neon-data-viz-lidar-co13flood-r,https://www.neonscience.org/resources/learning-hub/tutorials/data-viz-lidar-co13flood-r,unknown,excluded,source_reviewed,2026-12-10,

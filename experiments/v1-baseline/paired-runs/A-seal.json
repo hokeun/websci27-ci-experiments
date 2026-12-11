@@ -1,0 +1,9 @@
+{
+  "sealed_at_utc": "2026-12-10T04:12:29.268+00:00",
+  "files": {
+    "field-spectra.json": "ab96fc189a74a3afa4b97309a7d932e119514fdddb5aef6a7be28cbf0ca22f7a",
+    "bird-occupancy.json": "99abca76a6e74af403f68a0562434468a4eff2612fd656d4e7c50d95c788d7e7",
+    "filtered-phosphorus.json": "7e573cfd1064d0fe5bf6b6eb667bf51a6a21767214b7004a61ac682006f344ab",
+    "january-discharge.json": "56a0e645452320c993b544fcf8ebba0245c5e596b0d1203e9fb101748014a378"
+  }
+}

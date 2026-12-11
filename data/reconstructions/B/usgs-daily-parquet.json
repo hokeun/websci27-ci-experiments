@@ -1,0 +1,14 @@
+{
+  "url": "https://api.waterdata.usgs.gov/stac-files/daily/USGS-02037500/USGS-02037500.parquet",
+  "started_at": "2026-12-10T02:58:55+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/vnd.apache.parquet",
+    "Last-Modified": "Wed, 09 Dec 2026 06:14:01 GMT",
+    "ETag": "\"fa2b4a89fa0656c5cf2008917f671d75\""
+  },
+  "sha256": "e022033668d299f00b9d4eaba941abdc1d17e724875de2c01066e6454634678a",
+  "bytes": 209144,
+  "local_file": "raw/B/daily-series.parquet",
+  "finished_at": "2026-12-10T02:58:56+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "distinct_spectral_sample_ids": 25,
+  "distinct_taxon_ids": 7,
+  "domain": "D10",
+  "download_manifest_timestamp_utc": "2026-12-10T17:54:58Z",
+  "filter": {
+    "reflectanceCondition": "top of foliage (sunward) on black reference",
+    "wavelength_nm": 350
+  },
+  "measurement_csv_files": 25,
+  "measurement_rows_before_filter": 268875,
+  "outer_request_end_utc": "2024-08-31T23:59:59Z",
+  "outer_request_start_utc": "2020-05-01T00:00:00Z",
+  "output_sha256": {
+    "manifest_checksums.csv": "40224f224e950a29e56765e8c476fb23e979594d85caf5819b4006f692a93593",
+    "selected_350nm.csv": "9195fbbd73025b8fd9d59865a9cbbd651e7d9f3452daca6e4b8bcdfef76ba59e",
+    "taxon_counts.csv": "6825b44fd52e3f71dea1a5669555b341992ea2f97e4c15e873b8e171e83a2f0c"
+  },
+  "package_generated_utc": "2026-01-23T00:07:49Z",
+  "package_month": "2020-07",
+  "package_type": "expanded",
+  "product": "DP1.30012.001",
+  "release": "RELEASE-2026",
+  "release_doi": "10.48443/W373-V325",
+  "selected_condition_grid_per_sample": {
+    "distinct_wavelengths": 2151,
+    "maximum_nm": 2500.0,
+    "minimum_nm": 350.0,
+    "step_sizes_nm": [
+      1.0
+    ]
+  },
+  "selected_rows": 25,
+  "site": "RMNP",
+  "supplemental_documents_size_checked": 2,
+  "verified_provider_checksums_by_algorithm": {
+    "md5": 33
+  },
+  "zip_bytes": 6416462,
+  "zip_sha256": "fc60582d9d7b827388c64ff98e9aae1b8b341fe7b260016fe2979862e06960f2"
+}

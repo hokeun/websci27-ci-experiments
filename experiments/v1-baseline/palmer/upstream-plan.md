@@ -1,0 +1,7 @@
+# Archive comparison specification
+
+Recorded after the package count was sealed and before comparing the three archived tables. The packaged release is palmerpenguins 0.1.1. This deliberately selected supplement contributes one vignette, outside the original draw and pairs.
+
+Resolve the versioned PASTA package identifiers cited in the introductory vignette and in the release-period authors’ preparation script. For each version, match the data entity in the public DataONE resource map by its package and entity ID. Verify byte length and the registry digest on any downloaded public copy before treating it as a version-matched input. Record direct access separately. Never treat the package’s raw CSV or a matching set of counts as proof of archive identity.
+
+Apply the documented selection, spelling, missing-value and type conversions in base R. Preserve release concatenation order (Adélie, Gentoo, Chinstrap) and within-archive row order. The raw release CSV retains the species, study, sample number and individual ID that the curated CSV omits. Require unique complete keys from those four columns, use the released raw table to associate them with curated positions, and compare every row and every curated field, including missingness. Check archive order separately. Record both successes and differences, with the source version set, cell denominator and input/transformed digests. Calendar year comes from the recorded egg date. No fitting, random sampling or seed is involved.

@@ -1,0 +1,25 @@
+{
+  "study_date": "2026-12-09 America/Phoenix",
+  "os": "macOS Tahoe 26.5.2 (25F84)",
+  "kernel": "Darwin 25.5.0",
+  "machine": "arm64",
+  "R": "4.6.2",
+  "R_platform": "aarch64-apple-darwin23",
+  "R_base_distribution_modules": {
+    "base": "4.6.2", "stats": "4.6.2", "graphics": "4.6.2", "grDevices": "4.6.2",
+    "utils": "4.6.2", "datasets": "4.6.2", "methods": "4.6.2", "compiler": "4.6.2", "tools": "4.6.2"
+  },
+  "R_additional_packages_installed": [],
+  "session_zone": "UTC",
+  "observation_zone_Harvard": "America/New_York",
+  "tzdb": "2026e",
+  "LC_ALL_requested": "C",
+  "locale_observed": "C/C/C/C/C/C.UTF-8",
+  "common_case_driver_python": "3.9.6",
+  "optional_Parquet_decoder_python": "3.12.0",
+  "pyarrow": "24.0.0",
+  "curl": "8.7.1",
+  "package_setup_seconds": 0,
+  "seed": null,
+  "seed_reason": "All executed calculations are deterministic."
+}

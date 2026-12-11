@@ -1,0 +1,56 @@
+{
+  "selected_main": 9,
+  "main_coded": 9,
+  "main_pending": 0,
+  "discovery_claims": 2,
+  "main_page_outcomes": {
+    "agrees": 5,
+    "differs": 2,
+    "uncheckable": 2,
+    "rounding_boundary": 0
+  },
+  "main_replay_planned": 4,
+  "main_reexecuted": 0,
+  "main_blocked": 4,
+  "screening": {
+    "exclude": 152,
+    "include": 26,
+    "unknown": 6
+  },
+  "by_portal": {
+    "NEON": {
+      "listed": 164,
+      "eligible": 23,
+      "selected": 6,
+      "coded": 6,
+      "agrees": 5,
+      "differs": 0,
+      "uncheckable": 1,
+      "rounding_boundary": 0,
+      "planned": 2,
+      "completed": 0,
+      "blocked": 2,
+      "not_attempted": 0,
+      "raw_agrees": 0,
+      "raw_differs": 0,
+      "raw_boundary": 0
+    },
+    "USGS": {
+      "listed": 20,
+      "eligible": 3,
+      "selected": 3,
+      "coded": 3,
+      "agrees": 0,
+      "differs": 2,
+      "uncheckable": 1,
+      "rounding_boundary": 0,
+      "planned": 2,
+      "completed": 0,
+      "blocked": 2,
+      "not_attempted": 0,
+      "raw_agrees": 0,
+      "raw_differs": 0,
+      "raw_boundary": 0
+    }
+  }
+}

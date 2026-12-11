@@ -1,0 +1,9 @@
+{
+  "url": "https://water.code-pages.usgs.gov/dataRetrieval/articles/daily_data_statistics.html",
+  "resolved_url": "https://water.code-pages.usgs.gov/dataRetrieval/articles/daily_data_statistics.html",
+  "unit_id": "usgs-daily_data_statistics",
+  "sha256": "4e96ffd4883b72d4d17d8a04df751d9624153c8d692d430c614f447ca09f7562",
+  "captured_at": "2026-12-10T02:45:49+00:00",
+  "method": "HTTP GET",
+  "bytes": 95206
+}

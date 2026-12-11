@@ -1,0 +1,35 @@
+{
+  "case_id": "field-spectra",
+  "prior_answer_free_record": "data/reconstructions/B/field-spectra-record.json",
+  "prior_record_sha256": "7583069aa5ee36e5ac21262bcc3a2a2178d05f09a030964899b4e2cefb283a44",
+  "acquisition": {
+    "product": "DP1.30012.001, Field spectral data",
+    "population": "RMNP expanded package",
+    "variable": "taxonID and spectralSampleID, wavelength in nm",
+    "quality_policy": "Top of foliage on black reference; no additional quality filter specified"
+  },
+  "exchange": {
+    "provider_route": "https://data.neonscience.org/api/v0/data/DP1.30012.001/RMNP/2020-07?release=RELEASE-2026",
+    "selection": "Only July 2020 is listed at RMNP for the stated release."
+  },
+  "acquisition_receipt": "data/reconstructions/A/neon-spectra-month.json",
+  "input_sha256": null,
+  "historical_identifier": "10.48443/w373-v325",
+  "analysis": {
+    "operation": "Join fsp_spectralData, fsp_sampleMetadata and fsp_rawSpectra exactly as the tutorial. For the stated reflectance condition and 350 nm, count distinct taxonID among the retained rows.",
+    "denominator": "All retained observation rows at the one wavelength",
+    "output_unit": "count"
+  },
+  "added_sources": [
+    {
+      "source": "https://api.datacite.org/dois/10.48443/w373-v325",
+      "receipt": "neon-field-release-record.json",
+      "establishes": "Identifies the published product release independently of the citation filename printed on the tutorial."
+    },
+    {
+      "source": "https://api.github.com/repos/NEONScience/NEON-Data-Skills/contents/tutorials/R/AOP/Hyperspectral/Field-Spectra",
+      "receipt": "neon-field-tutorial-assets.json",
+      "establishes": "Top-level source listing shows code and figures, no observation archive."
+    }
+  ]
+}

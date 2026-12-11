@@ -1,0 +1,12 @@
+{
+  "url": "https://data.neonscience.org/api/v0/products/DP1.10003.001?release=RELEASE-2026",
+  "started_at": "2026-12-10T02:52:24+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "sha256": "c6fb0914a74ab74fb715aa334e64cb272762cd98461c0394f15931941d5a02e3",
+  "bytes": 79159,
+  "local_file": "raw/A/birds-release.json",
+  "finished_at": "2026-12-10T02:52:24+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "a3dbe27743fa5f5a08ecc50acfe0843186b8911e1523430cfcf91e520ea30ea0",
+  "observation_csv_sha256": "9d94898dfedfba2aa69a46fbbecd6f15fc176a3fbc687c9b3857d63563ff3b51",
+  "case_record_sha256": "23f679273c9112e06b4e383a1b347677fb00a1ba2f0c9ba5cf1e2f2e3b48347f",
+  "local_timestamp_window_rows": 105120,
+  "nonexistent_eastern_time_rows": 12,
+  "missing_when_preserving_all_local_labels": 2,
+  "rows_after_excluding_nonexistent_local_times": 105108,
+  "missing_after_excluding_nonexistent_local_times": 2
+}

@@ -1,0 +1,51 @@
+<h2>Assess Model Performance</h2>
+<p>Next we can assess the performance of this classification, by looking at some different metrics. The train accuracy should be high (close to 1, or 100%), as it is testing the performance on the data used to generate the model - however, it is not an accurate representation of the actual accuracy. Instead, the test accuracy tends to be a little more reliable, as it is an independent assessment on the separate (test) data set.</p>
+<pre><code class="language-javascript">// Accuracy Assessment
+// Calculate a confusion matrix and overall accuracy for the training sample
+// Note that this overestimates the accuracy of the model since it does not consider the test sample
+var train_accuracy = trained_classifier.confusionMatrix().accuracy();
+print('Train Accuracy', train_accuracy);
+</code></pre>
+<p>If you look at the console, you should see a train accuracy of close to 0.99, pretty good! But we expect this to be good, because we are calculating the accuracy of the samples we used to generate the model. It is not representative of the actual model accuracy.</p>
+<p>We can also look at some other accuracy metrics. We won't go into details on each of these, but highlight some of the main takeaways for each of the metrics. For more information on accuracy assessments, you can also refer to <a href="https://blog.gishub.org/earth-engine-tutorial-33-performing-accuracy-assessment-for-image-classification" target="_blank"> Qiusheng Wu's Accuracy Assessment for Image Classification Tutorial</a></p>
+<ul>
+<li><strong>Confusion Matrix</strong>: 2D matrix for a classifier based on its training data, where Axis 0 of the matrix corresponds to the input classes (reference data), and axis 1 corresponds to the output classes (classified data). The rows and columns start at class 0 and increase sequentially up to the maximum class value.</li>
+<li><strong>Overall Accuracy</strong>: conveys what proportion were mapped correctly out of all of the reference sites (includes training and test data)</li>
+<li><strong>Kappa Coefficient</strong>: evaluates how well a classification performs as compared to randomly assigning classes</li>
+<li><strong>Producer's Accuracy</strong>: frequency with which a real feature on the ground is correctly shown in the classified map (corresponds to error of omission)</li>
+<li><strong>User's Accuracy</strong>: frequency with which a feature in the classified map will actually be present on the ground (corresponds to error of commission)</li>
+</ul>
+<pre><code class="language-javascript">// Test the classification accuracy (more reliable estimation of accuracy)
+// Extract spectral signatures from airshed reflectance image for test sample
+var test = clbj_sdr_chm_airshed.sampleRegions({
+  collection: test,
+  properties: ['taxonIDnum'],
+  scale: 1,
+  tileScale: 16
+});
+
+// Calculate different test accuracy estimates
+var test_classification = test.classify(trained_classifier);
+print('Confusion Matrix', test_classification.errorMatrix('taxonIDnum', 'classification'));
+print('Overall Accuracy', test_classification.errorMatrix('taxonIDnum', 'classification').accuracy());
+// Kappa Coefficient: evaluates how well a classification performs as compared to randomly assigning values
+print('Kappa Coefficient', test_classification.errorMatrix('taxonIDnum', 'classification').kappa());
+// Producer's Accuracy: frequency with which a real feature on the ground is correctly shown in the classified map (corresponds to error of omission)
+print('Producers Accuracy', test_classification.errorMatrix('taxonIDnum', 'classification').producersAccuracy());
+// User's Accuracy: frequency with which a feature in the classified map will actually be present on the ground (corresponds to error of commission)
+print('Users Accuracy', test_classification.errorMatrix('taxonIDnum', 'classification').consumersAccuracy());
+</code></pre>
+<p>When you look in the Console and expand the metrics, you can assess the values. Note each taxon ID is assigned a number so you will need to refer to the order in the code to understand the Confusion Matrix as well as the Producer's and User's Accuracy. Each class is listed below for reference, along with the number of training samples for each of the species, in parentheses. When interpreting accuracy, it's important to consider how many training samples were used to generate the model; the model accuracy is impacted if there is poor representation in the training data.</p>
+<ol start="0">
+<li>CELA - Sugarberry (12)</li>
+<li>JUVI - Eastern Redcedar (35)</li>
+<li>PRME - Mexican Plum (2)</li>
+<li>QUMA3 - Blackjack Oak (26)</li>
+<li>QUST - Post Oak (162)</li>
+<li>ULAL - Winged Elm (5)</li>
+<li>ULCR - Cedar Elm (18)</li>
+<li>GRSS - Grass (8)</li>
+<li>WATR - Water (6)</li>
+<li>SHADE - Shade (9)</li>
+</ol>
+<h2>Display Model Results</h2>

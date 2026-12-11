@@ -1,0 +1,14 @@
+{
+  "url": "https://ndownloader.figshare.com/files/3701572",
+  "started_at": "2026-12-10T02:58:55+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/zip",
+    "Last-Modified": "Fri, 06 Nov 2026 12:38:26 GMT",
+    "ETag": "\"84d284390e1791de6fcd9bca05632d9e\""
+  },
+  "sha256": "a3dbe27743fa5f5a08ecc50acfe0843186b8911e1523430cfcf91e520ea30ea0",
+  "bytes": 10507719,
+  "local_file": "raw/B/harvard-teaching.zip",
+  "finished_at": "2026-12-10T02:58:57+00:00"
+}

@@ -1,0 +1,10 @@
+portal,claim_id,unit,prose,displayed,page_result,historical_endpoint,evidence_in_both_arms,later_evidence
+NEON,field-spectra,count,7,7,agrees,not_reached,release_http_403,Portal ZIP reproduced 7/7 taxon counts
+NEON,bird-occupancy,fraction,0.47,0.4681362,agrees,not_reached,release_http_403,Portal ZIP reproduced BARR's 2017 nondetection
+NEON,classification-training,fraction,0.99,,uncheckable,unpaired,unpaired,
+NEON,soil-duplicates,count,0,0,agrees,unpaired,unpaired,
+NEON,macroinvertebrate-richness,taxa/sample,30,30.17635,agrees,unpaired,unpaired,
+NEON,harvard-missing,count,2,2,agrees,unpaired,unpaired,
+USGS,filtered-phosphorus,count,1318,1,differs,not_reached,service_capture_only,Later service reproduced the filtered count of one
+USGS,january-discharge,ft^3/s,112,15787.097,differs,not_reached,service_capture_only,Later service reproduced the James River mean
+USGS,choptank-rows,count,96,,uncheckable,unpaired,unpaired,

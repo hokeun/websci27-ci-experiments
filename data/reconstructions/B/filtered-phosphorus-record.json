@@ -1,0 +1,39 @@
+{
+  "case": "phosphorus",
+  "acquisition": {
+    "station": "USGS-04183500",
+    "analyte": "Phosphorus as phosphorus, water, filtered",
+    "data_unit": "one USGS sample-result row"
+  },
+  "exchange": {
+    "source": "https://api.waterdata.usgs.gov/samples-data/results/narrow?mimeType=text%2Fcsv&monitoringLocationIdentifier=USGS-04183500&characteristicUserSupplied=Phosphorus%20as%20phosphorus%2C%20water%2C%20filtered",
+    "selection": "Exact characteristicUserSupplied label and station, all available dates; narrow results profile."
+  },
+  "storage": {
+    "input_sha256": "6435a425a6d84eba409af1e8edf083bc82718303d51423f07d133160ed813066",
+    "historical_version": null,
+    "scope": "Retained current observation response from A. The UI summary does not preserve the individual historical observation rows."
+  },
+  "analysis": {
+    "operation": "Count result rows with the exact filtered label at the station",
+    "denominator": "All rows of the filtered result response",
+    "code": "scripts/replay_usgs.py phosphorus"
+  },
+  "added_evidence": [
+    {
+      "source": "https://api.waterdata.usgs.gov/samples-data/results/narrow?mimeType=text%2Fcsv&monitoringLocationIdentifier=USGS-04183500&characteristicUserSupplied=Phosphorus%20as%20phosphorus%2C%20water%2C%20unfiltered",
+      "receipt": "usgs-phosphorus-unfiltered.json",
+      "establishes": "Separately inspect the current unfiltered population to diagnose the label confusion, outside the paired target."
+    },
+    {
+      "source": "https://api.github.com/repos/DOI-USGS/dataRetrieval/contents/vignettes",
+      "receipt": "usgs-sample-vignette-directory.json",
+      "establishes": "Public package files can be checked for a versioned input or a source path for it."
+    },
+    {
+      "source": "https://api.github.com/repos/DOI-USGS/dataRetrieval/git/blobs/1e3f3af19394d1fca0c756285294b1e00c021d11",
+      "receipt": "usgs-samples-vignette.json",
+      "establishes": "The article source uses live summary and results calls for the Antwerp example. It does not name an archived Antwerp observation response."
+    }
+  ]
+}

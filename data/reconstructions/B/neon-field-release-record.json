@@ -1,0 +1,13 @@
+{
+  "url": "https://api.datacite.org/dois/10.48443/w373-v325",
+  "started_at": "2026-12-10T02:58:18+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "ETag": "W/\"ed37186394c94f9b143f18807fd423c4\""
+  },
+  "sha256": "ed37186394c94f9b143f18807fd423c45c6a5d5107136507188707e6799267f3",
+  "bytes": 24631,
+  "local_file": "raw/B/neon-field-doi.json",
+  "finished_at": "2026-12-10T02:58:19+00:00"
+}

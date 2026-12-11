@@ -1,0 +1,12 @@
+claim_id,cohort,portal,unit_id,measure,unit,prose_value,display_normalized,page_result,page_gap,replay_status,replay_normalized,replay_vs_prose,replay_vs_display
+explore-flag,discovery,NEON,neon-saat,Records flagged,%,23,23.4029700,agrees,0.4029700,not_attempted,,uncheckable,uncheckable
+explore-missing,discovery,NEON,neon-saat,Missing mean temperatures,%,22,14.7500,differs,7.2500,not_attempted,,uncheckable,uncheckable
+field-spectra,main,NEON,neon-explore-field-spectra,Taxa in retained field spectra,count,7,7,agrees,0,blocked,,uncheckable,uncheckable
+bird-occupancy,main,NEON,neon-bird-occupancy-modelling,Fitted occupancy probability,fraction,0.47,0.4681362,agrees,0.0018638,blocked,,uncheckable,uncheckable
+classification-training,main,NEON,neon-aop-gee-random-forest-classification,Training-sample accuracy,fraction,0.99,,uncheckable,,not_attempted,,uncheckable,uncheckable
+soil-duplicates,main,NEON,neon-new-features-2025,Soil-moisture records with duplicated keys,count,0,0,agrees,0,not_attempted,,uncheckable,uncheckable
+macroinvertebrate-richness,main,NEON,neon-aquatic-diversity-macroinvertebrates,Mean local richness,taxa/sample,30,30.17635,agrees,0.17635,not_attempted,,uncheckable,uncheckable
+harvard-missing,main,NEON,neon-dc-subset-data-no-data-values-r,Missing air-temperature entries,count,2,2,agrees,0,not_attempted,,uncheckable,uncheckable
+filtered-phosphorus,main,USGS,usgs-samples_data,Filtered phosphorus results,count,1318,1,differs,1317,blocked,,uncheckable,uncheckable
+january-discharge,main,USGS,usgs-daily_data_statistics,January 2024 mean discharge,ft^3/s,112,15787.097,differs,15675.097,blocked,,uncheckable,uncheckable
+choptank-rows,main,USGS,usgs-dataretrieval,Returned 15-minute discharge records,count,96,,uncheckable,,not_attempted,,uncheckable,uncheckable

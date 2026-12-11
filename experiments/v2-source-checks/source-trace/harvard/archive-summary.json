@@ -1,0 +1,76 @@
+{
+  "archive_sha256": "a3dbe27743fa5f5a08ecc50acfe0843186b8911e1523430cfcf91e520ea30ea0",
+  "window_local_inclusive": "2009-01-01T00:00",
+  "window_local_exclusive": "2012-01-01T00:00",
+  "station": {
+    "unique_labels": 105120,
+    "missing_temperatures": [
+      {
+        "station_clock_label": "2009-07-08T14:15",
+        "source_air_temperature_flag": "M"
+      },
+      {
+        "station_clock_label": "2010-10-18T09:30",
+        "source_air_temperature_flag": "M"
+      }
+    ],
+    "nonmissing_temperatures": 105118,
+    "sum_nonmissing_deg_C": "890076.6",
+    "mean_nonmissing_deg_C": "8.467404"
+  },
+  "bundled_subset": {
+    "unique_labels": 105108,
+    "missing_temperatures": [
+      {
+        "station_clock_label": "2009-07-08T14:15",
+        "source_air_temperature_flag": "M"
+      },
+      {
+        "station_clock_label": "2010-10-18T09:30",
+        "source_air_temperature_flag": "M"
+      }
+    ],
+    "nonmissing_temperatures": 105106,
+    "sum_nonmissing_deg_C": "890027.5",
+    "mean_nonmissing_deg_C": "8.467904"
+  },
+  "station_labels_written_as_24_00": 1095,
+  "shared_timestamps": 105108,
+  "station_only_timestamps": 12,
+  "subset_only_timestamps": 0,
+  "shared_fields_compared": [
+    "jd",
+    "airt",
+    "f.airt",
+    "rh",
+    "f.rh",
+    "dewp",
+    "f.dewp",
+    "prec",
+    "f.prec",
+    "slrr",
+    "f.slrr",
+    "parr",
+    "f.parr",
+    "netr",
+    "f.netr",
+    "bar",
+    "f.bar",
+    "wspd",
+    "f.wspd",
+    "wres",
+    "f.wres",
+    "wdir",
+    "f.wdir",
+    "wdev",
+    "f.wdev",
+    "gspd",
+    "f.gspd",
+    "s10t",
+    "f.s10t"
+  ],
+  "different_nonmissing_values_or_flags": 0,
+  "different_missing_value_encodings": {
+    "prec: '' to 'NA'": 863
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "james-daily-a.json": {
+    "provider": "U.S. Geological Survey",
+    "query": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/daily/items?monitoring_location_id=USGS-02037500&parameter_code=00060&statistic_id=00003&datetime=2024-01-01%2F2024-01-31&f=json&limit=100",
+    "retrieved_at_utc": "2026-12-10T02:52:25+00:00",
+    "http_status": 200,
+    "provider_sha256": "d1f3c78b22abae75551b02bcd7e172dfa53113e63613916523720daba095ef05",
+    "file_sha256": "d1f3c78b22abae75551b02bcd7e172dfa53113e63613916523720daba095ef05",
+    "transformation": "original captured bytes"
+  },
+  "james-daily-b.parquet": {
+    "provider": "U.S. Geological Survey",
+    "query": "https://api.waterdata.usgs.gov/stac-files/daily/USGS-02037500/USGS-02037500.parquet",
+    "retrieved_at_utc": "2026-12-10T02:58:56+00:00",
+    "http_status": 200,
+    "provider_sha256": "e022033668d299f00b9d4eaba941abdc1d17e724875de2c01066e6454634678a",
+    "file_sha256": "e022033668d299f00b9d4eaba941abdc1d17e724875de2c01066e6454634678a",
+    "transformation": "original captured bytes"
+  },
+  "james-daily-b-all.csv.gz": {
+    "provider": "U.S. Geological Survey",
+    "query": "https://api.waterdata.usgs.gov/stac-files/daily/USGS-02037500/USGS-02037500.parquet",
+    "retrieved_at_utc": "2026-12-10T02:58:56+00:00",
+    "http_status": 200,
+    "provider_sha256": "e022033668d299f00b9d4eaba941abdc1d17e724875de2c01066e6454634678a",
+    "file_sha256": "cfb001bb7761402acaaf36ae3ba6d39ea819dd49f28211078e521dbfd644cc65",
+    "transformation": "all Parquet rows, eight fields, in source row order; gzip transport",
+    "uncompressed_sha256": "06f2123a714c22df34b4238bfa0fc18fb13c61ba26c793ff883024f0fa3ef937"
+  },
+  "maumee-filtered.csv": {
+    "provider": "U.S. Geological Survey",
+    "query": "https://api.waterdata.usgs.gov/samples-data/results/narrow?mimeType=text%2Fcsv&monitoringLocationIdentifier=USGS-04183500&characteristicUserSupplied=Phosphorus%20as%20phosphorus%2C%20water%2C%20filtered",
+    "retrieved_at_utc": "2026-12-10T02:52:27+00:00",
+    "http_status": 200,
+    "provider_sha256": "6435a425a6d84eba409af1e8edf083bc82718303d51423f07d133160ed813066",
+    "file_sha256": "5cbf3df8d8a7a8dd219ccb2fb1ea7df7a23cd2cdab25066b857d143116169f31",
+    "transformation": "all returned rows, four fields retained in original order",
+    "fields": [
+      "Location_Identifier",
+      "Result_CharacteristicUserSupplied",
+      "Result_MeasureIdentifier",
+      "LastChangeDate"
+    ]
+  },
+  "maumee-unfiltered.csv": {
+    "provider": "U.S. Geological Survey",
+    "query": "https://api.waterdata.usgs.gov/samples-data/results/narrow?mimeType=text%2Fcsv&monitoringLocationIdentifier=USGS-04183500&characteristicUserSupplied=Phosphorus%20as%20phosphorus%2C%20water%2C%20unfiltered",
+    "retrieved_at_utc": "2026-12-10T02:58:29+00:00",
+    "http_status": 200,
+    "provider_sha256": "1db3ed3e7915ca1409c0df50e9c9d4363523e0d9bea98afc0f3f690f31437364",
+    "file_sha256": "777f18049c0834f17e8685341cacafc500e7e2ac1d293c0236d2d28d77d6e43d",
+    "transformation": "all returned rows, four fields retained in original order",
+    "fields": [
+      "Location_Identifier",
+      "Result_CharacteristicUserSupplied",
+      "Result_MeasureIdentifier",
+      "LastChangeDate"
+    ]
+  }
+}

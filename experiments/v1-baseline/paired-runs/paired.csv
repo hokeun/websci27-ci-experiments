@@ -1,0 +1,9 @@
+claim_id,condition,historical_status,current_value,denominator,unit,http_status,http_event,input_sha256,transformed_sha256,elapsed_seconds
+field-spectra,A,blocked,,,,403,new official site-month GET,,,0.302
+bird-occupancy,A,blocked,,,,403,new official site-month GET,,,0.268
+filtered-phosphorus,A,blocked,1,1,count,200,"previously captured response, verified locally",6435a425a6d84eba409af1e8edf083bc82718303d51423f07d133160ed813066,f1be70006881abec0a2a6d26b475759b6b5f946cc6284c0654d79b65f110e4fb,0.151
+january-discharge,A,blocked,15787.097,31,ft^3/s,200,"previously captured response, verified locally",d1f3c78b22abae75551b02bcd7e172dfa53113e63613916523720daba095ef05,2c00737afd355e4dee577977ec56236c66c438c064f255dcb03ad2aef8c98662,0.151
+field-spectra,B,blocked,,,,403,new official site-month GET,,,0.333
+bird-occupancy,B,blocked,,,,403,new official site-month GET,,,0.285
+filtered-phosphorus,B,blocked,1,1,count,200,"previously captured response, verified locally",6435a425a6d84eba409af1e8edf083bc82718303d51423f07d133160ed813066,f1be70006881abec0a2a6d26b475759b6b5f946cc6284c0654d79b65f110e4fb,0.115
+january-discharge,B,blocked,15787.097,31,ft^3/s,200,"previously captured response, verified locally",e022033668d299f00b9d4eaba941abdc1d17e724875de2c01066e6454634678a,2c00737afd355e4dee577977ec56236c66c438c064f255dcb03ad2aef8c98662,1.436

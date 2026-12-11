@@ -1,0 +1,4 @@
+"scope","rows","fields","unique_keys","row_order_equal","equal_rows","cells","equal_cells","raw_cells","equal_raw_cells","complete_rows","missing_cells","derived_sha256"
+"package-raw",344,8,344,TRUE,344,2752,2752,5848,5848,333,19,"f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+"preparation",344,8,344,TRUE,344,2752,2752,5848,5848,333,19,"f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+"vignette",344,8,344,TRUE,344,2752,2752,5848,5848,333,19,"f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"

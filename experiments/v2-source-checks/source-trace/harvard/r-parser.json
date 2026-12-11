@@ -1,0 +1,91 @@
+{
+  "environment": {
+    "r_version": "R version 4.6.2 (2026-10-29)",
+    "platform": "aarch64-apple-darwin23",
+    "operating_system": "macOS Tahoe 26.5.2",
+    "kernel": "25.5.0",
+    "system_timezone": "America/Phoenix",
+    "tz_environment": "(unset)",
+    "tz_directory": "/var/db/timezone/zoneinfo",
+    "tz_database_version": "2026f",
+    "time_locale": "C.UTF-8",
+    "literal_timezone": "America/New_York",
+    "fixed_timezone": "Etc/GMT+5"
+  },
+  "counts": {
+    "fixed_window_rows": 105120,
+    "fixed_distinct_timestamps": 105120,
+    "fixed_window_midnight_rollovers": 1095,
+    "fixed_missing_temperatures": 2,
+    "fixed_mean_deg_C": "8.467404",
+    "civil_window_rows_after_lesson_subset": 105108,
+    "civil_distinct_instants_after_subset": 105108,
+    "civil_missing_timestamps_before_subset_in_fixed_window": 12,
+    "civil_nonmissing_labels_shifted_in_fixed_window": 0,
+    "civil_missing_timestamps_after_lesson_subset": 0,
+    "civil_missing_temperatures": 2,
+    "civil_mean_deg_C": "8.467904"
+  },
+  "spring_labels": [
+    {
+      "station_clock_label": "2009-03-08T02:00",
+      "fixed_result": "2009-03-08T02:00-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2009-03-08T02:15",
+      "fixed_result": "2009-03-08T02:15-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2009-03-08T02:30",
+      "fixed_result": "2009-03-08T02:30-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2009-03-08T02:45",
+      "fixed_result": "2009-03-08T02:45-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2010-03-14T02:00",
+      "fixed_result": "2010-03-14T02:00-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2010-03-14T02:15",
+      "fixed_result": "2010-03-14T02:15-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2010-03-14T02:30",
+      "fixed_result": "2010-03-14T02:30-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2010-03-14T02:45",
+      "fixed_result": "2010-03-14T02:45-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2011-03-13T02:00",
+      "fixed_result": "2011-03-13T02:00-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2011-03-13T02:15",
+      "fixed_result": "2011-03-13T02:15-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2011-03-13T02:30",
+      "fixed_result": "2011-03-13T02:30-0500",
+      "civil_result": "NA"
+    },
+    {
+      "station_clock_label": "2011-03-13T02:45",
+      "fixed_result": "2011-03-13T02:45-0500",
+      "civil_result": "NA"
+    }
+  ]
+}

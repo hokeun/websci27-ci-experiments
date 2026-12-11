@@ -1,0 +1,13 @@
+{
+  "url": "https://api.datacite.org/dois/10.48443/v6hs-mx57",
+  "started_at": "2026-12-10T02:58:18+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "ETag": "W/\"f2e94c06fd2ebcb19e9623698552b0ec\""
+  },
+  "sha256": "f2e94c06fd2ebcb19e9623698552b0ecdea3520ca0af0f5b851cbef2bbb89018",
+  "bytes": 40983,
+  "local_file": "raw/B/neon-bird-doi.json",
+  "finished_at": "2026-12-10T02:58:19+00:00"
+}

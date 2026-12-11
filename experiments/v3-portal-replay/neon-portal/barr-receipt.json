@@ -1,0 +1,26 @@
+{
+  "all_listed_months_covered": true,
+  "catalog_sha256": "ff86226fc2370a43cfa0cca50006a38a1bb3c26b671a538a4f8f26d10b58de89",
+  "countdata_rows": 553,
+  "detection_history_cell": 0,
+  "joined_species_level_rows": 426,
+  "listed_site_months_for_year": [
+    "2017-07"
+  ],
+  "manifest_timestamp_utc": "2026-12-11T05:23:52Z",
+  "month": "2017-07",
+  "package_type": "expanded",
+  "perpoint_rows": 72,
+  "product": "DP1.10003.001",
+  "provider_files_verified": {
+    "md5": 9
+  },
+  "release": "RELEASE-2026",
+  "release_catalog_url": "https://data.neonscience.org/api/v0/releases/RELEASE-2026/products/DP1.10003.001",
+  "site": "BARR",
+  "target_detection_rows": 0,
+  "target_scientific_name": "Melanerpes carolinus",
+  "valid_point_surveys": 72,
+  "year": "2017",
+  "zip_sha256": "cb0b83faab744e1540a8e83b84a5bbd71d69b35438b3f03afa473cc58a25912c"
+}

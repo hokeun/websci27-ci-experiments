@@ -1,0 +1,31 @@
+{
+  "acquisition": {
+    "product": "synthetic temperature table",
+    "site_or_population": "A",
+    "period": "test times 1 and 2",
+    "field_unit": "degC"
+  },
+  "exchange": {
+    "source": "local software test",
+    "query": "two sites in three synthetic records"
+  },
+  "storage": {
+    "release_or_snapshot": "fixture-v1",
+    "input_sha256": "83333967969edce2f62c23ecef9c7e9197cdd99f0d9349952bc162de39e34256"
+  },
+  "analysis": {
+    "filters": {
+      "site": "A"
+    },
+    "operation": "missing_fraction",
+    "column": "temperature",
+    "test_value": null,
+    "missing_values": [
+      "NA",
+      ""
+    ],
+    "denominator": "all_selected_rows",
+    "output_unit": "%",
+    "code_version": "fixture-v1"
+  }
+}

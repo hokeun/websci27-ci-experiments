@@ -1,0 +1,19 @@
+{
+  "value": "15787.097",
+  "unit": "ft^3/s",
+  "denominator_rows": 31,
+  "daily_sum": "489400",
+  "returned_rows": 31,
+  "calendar_days": 31,
+  "last_modified": [
+    "2025-03-11T22:05:12.210854+00:00"
+  ],
+  "time_series_ids": [
+    "3995ee5508334084af0a1325f951eadf"
+  ],
+  "selection": "USGS-02037500, 00060/00003, approved daily means, 2024-01-01 through 2024-01-31",
+  "input_sha256": "d2cb5327911b3f4f0a27f4eee93db4c31e71405b096afdb024c9197e2e2f5368",
+  "python": "3.12.0",
+  "script_sha256": "e336dfeffea756f0e61f17321ce350233e700b9038e33e395856673503fecb90",
+  "record_sha256": "d0c2857ff8429581095ae40c68fe0adbd12d775817ed4c6855ad1a6d8156b748"
+}

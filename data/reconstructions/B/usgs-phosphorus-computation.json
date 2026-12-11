@@ -1,0 +1,13 @@
+{
+  "value": "1",
+  "unit": "count",
+  "denominator_rows": 1,
+  "selection": "USGS-04183500, Phosphorus as phosphorus, water, filtered, all returned result rows",
+  "change_dates": [
+    "2026-12-07"
+  ],
+  "input_sha256": "6435a425a6d84eba409af1e8edf083bc82718303d51423f07d133160ed813066",
+  "python": "3.12.0",
+  "script_sha256": "e336dfeffea756f0e61f17321ce350233e700b9038e33e395856673503fecb90",
+  "record_sha256": "7faca0fe2c8a007952ee66ab685a61a4c08fadd02a0cb5b1de6a9fd08b6ac8b7"
+}

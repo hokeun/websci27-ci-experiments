@@ -1,0 +1,80 @@
+{
+  "type": "logical bounds under existing page coding and unknown entrant outcomes",
+  "claims_per_draw": 9,
+  "minimum_agreements": 3,
+  "maximum_agreements": 5,
+  "draws": [
+    {
+      "neon_in_rank_order": [
+        "neon-explore-field-spectra",
+        "neon-bird-occupancy-modelling",
+        "neon-aop-gee-random-forest-classification",
+        "neon-new-features-2025",
+        "neon-aquatic-diversity-macroinvertebrates",
+        "neon-dc-subset-data-no-data-values-r"
+      ],
+      "uncoded_entrants": [],
+      "displaced_original_units": [],
+      "minimum_agreements": 5,
+      "maximum_agreements": 5
+    },
+    {
+      "neon_in_rank_order": [
+        "neon-explore-field-spectra",
+        "neon-bird-occupancy-modelling",
+        "neon-eddy-diel-cycle",
+        "neon-aop-gee-random-forest-classification",
+        "neon-new-features-2025",
+        "neon-aquatic-diversity-macroinvertebrates"
+      ],
+      "uncoded_entrants": [
+        "neon-eddy-diel-cycle"
+      ],
+      "displaced_original_units": [
+        "neon-dc-subset-data-no-data-values-r"
+      ],
+      "minimum_agreements": 4,
+      "maximum_agreements": 5
+    },
+    {
+      "neon_in_rank_order": [
+        "neon-explore-field-spectra",
+        "neon-bird-occupancy-modelling",
+        "neon-tm-disturbance-events-co13flood",
+        "neon-aop-gee-random-forest-classification",
+        "neon-new-features-2025",
+        "neon-aquatic-diversity-macroinvertebrates"
+      ],
+      "uncoded_entrants": [
+        "neon-tm-disturbance-events-co13flood"
+      ],
+      "displaced_original_units": [
+        "neon-dc-subset-data-no-data-values-r"
+      ],
+      "minimum_agreements": 4,
+      "maximum_agreements": 5
+    },
+    {
+      "neon_in_rank_order": [
+        "neon-explore-field-spectra",
+        "neon-bird-occupancy-modelling",
+        "neon-tm-disturbance-events-co13flood",
+        "neon-eddy-diel-cycle",
+        "neon-aop-gee-random-forest-classification",
+        "neon-new-features-2025"
+      ],
+      "uncoded_entrants": [
+        "neon-eddy-diel-cycle",
+        "neon-tm-disturbance-events-co13flood"
+      ],
+      "displaced_original_units": [
+        "neon-aquatic-diversity-macroinvertebrates",
+        "neon-dc-subset-data-no-data-values-r"
+      ],
+      "minimum_agreements": 3,
+      "maximum_agreements": 5
+    }
+  ],
+  "scenarios_sha256": "965ae0bd800389b86deb78e383eb5fadb6b7f9e641599a2d6b591c4f4ab5cb3c",
+  "claims_sha256": "719fb29e87eca90e8e264cabcc061165e8b251045ab20231d23acd9bed3c6042"
+}

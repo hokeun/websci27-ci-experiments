@@ -1,0 +1,7 @@
+{
+  "url": "https://data.neonscience.org/api/v0/data/DP1.10003.001/BARR/2017-07?release=RELEASE-2026",
+  "started_at": "2026-12-10T02:54:25+00:00",
+  "http_status": 403,
+  "error": "Forbidden",
+  "finished_at": "2026-12-10T02:54:25+00:00"
+}

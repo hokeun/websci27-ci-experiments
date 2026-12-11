@@ -1,0 +1,9 @@
+{
+  "url": "https://www.neonscience.org/resources/learning-hub/tutorials",
+  "resolved_url": "https://www.neonscience.org/resources/learning-hub/tutorials",
+  "unit_id": "neon-catalog",
+  "sha256": "c541115bbf74729046226b991b451b3289713ce71830cedf9b5acfbea1309766",
+  "captured_at": "2026-12-10T02:42:45+00:00",
+  "method": "HTTP GET",
+  "bytes": 87534
+}

@@ -1,0 +1,7 @@
+{
+  "url": "https://waterdata.usgs.gov/nwis/wys_rpt/?site_no=02037500&agency_cd=USGS&wy=2024",
+  "started_at": "2026-12-10T02:58:19+00:00",
+  "http_status": 403,
+  "error": "Forbidden",
+  "finished_at": "2026-12-10T02:58:19+00:00"
+}

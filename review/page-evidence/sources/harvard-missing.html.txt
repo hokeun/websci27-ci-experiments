@@ -1,0 +1,19 @@
+<h3>NoData Values Can Impact Calculations</h3>
+<p>It is important to consider <code>NoData</code> values when performing calculations on our
+data. For example, R will not properly calculate certain functions if there
+are <code>NA</code> values in the data, unless we explicitly tell it to ignore them.</p>
+<pre><code># calculate mean of air temperature
+mean(harMet15.09.11$airt)
+
+## [1] NA
+
+# are there NA values in our data?
+sum(is.na(harMet15.09.11$airt))
+
+## [1] 2
+</code></pre>
+<p>R will not return a value for the mean as there <code>NA</code> values in the air
+temperature column. Because there are only 2 missing values (out of 105,108) for
+air temperature, we aren't that worried about a skewed 3 year mean. We can tell
+R to ignore noData values in the mean calculations using <code>na.rm=</code>
+(NA.remove).</p>

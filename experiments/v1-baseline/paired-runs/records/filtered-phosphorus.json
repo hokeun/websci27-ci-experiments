@@ -1,0 +1,39 @@
+{
+  "case_id": "filtered-phosphorus",
+  "prior_answer_free_record": "data/reconstructions/B/filtered-phosphorus-record.json",
+  "prior_record_sha256": "7faca0fe2c8a007952ee66ab685a61a4c08fadd02a0cb5b1de6a9fd08b6ac8b7",
+  "acquisition": {
+    "station": "USGS-04183500",
+    "analyte": "Phosphorus as phosphorus, water, filtered",
+    "data_unit": "one USGS sample-result row"
+  },
+  "exchange": {
+    "source": "https://api.waterdata.usgs.gov/samples-data/results/narrow?mimeType=text%2Fcsv&monitoringLocationIdentifier=USGS-04183500&characteristicUserSupplied=Phosphorus%20as%20phosphorus%2C%20water%2C%20filtered",
+    "selection": "Exact characteristicUserSupplied label and station, all available dates; narrow results profile."
+  },
+  "acquisition_receipt": "data/reconstructions/A/usgs-samples-filtered.json",
+  "input_sha256": "6435a425a6d84eba409af1e8edf083bc82718303d51423f07d133160ed813066",
+  "historical_identifier": null,
+  "analysis": {
+    "operation": "Count result rows with the exact filtered label at the station",
+    "denominator": "All rows of the filtered result response",
+    "code": "Validate returned records and count unique result identifiers with native_compute.R."
+  },
+  "added_sources": [
+    {
+      "source": "https://api.waterdata.usgs.gov/samples-data/results/narrow?mimeType=text%2Fcsv&monitoringLocationIdentifier=USGS-04183500&characteristicUserSupplied=Phosphorus%20as%20phosphorus%2C%20water%2C%20unfiltered",
+      "receipt": "usgs-phosphorus-unfiltered.json",
+      "establishes": "Separately inspect the current unfiltered population to diagnose the label confusion, outside the paired target."
+    },
+    {
+      "source": "https://api.github.com/repos/DOI-USGS/dataRetrieval/contents/vignettes",
+      "receipt": "usgs-sample-vignette-directory.json",
+      "establishes": "Public package files can be checked for a versioned input or a source path for it."
+    },
+    {
+      "source": "https://api.github.com/repos/DOI-USGS/dataRetrieval/git/blobs/1e3f3af19394d1fca0c756285294b1e00c021d11",
+      "receipt": "usgs-samples-vignette.json",
+      "establishes": "The article source uses live summary and results calls for the Antwerp example. It does not name an archived Antwerp observation response."
+    }
+  ]
+}

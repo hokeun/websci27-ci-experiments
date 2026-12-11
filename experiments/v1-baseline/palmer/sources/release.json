@@ -1,0 +1,24 @@
+{
+  "release": "0.1.1",
+  "release_author_commit": "fb25be2e911234f04ca03689026b40d0f437a270",
+  "public_replica_commit": "87e48f461293e12694cda52058d7e0897b3bb593",
+  "published": "2022-08-15 07:40:07 UTC",
+  "package_license": "CC0",
+  "released_files": {
+    "inst/extdata/penguins.csv": {
+      "sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+      "bytes": 15241,
+      "git_blob": "25b46d384bf81f8399188500ea54917bb49d8890"
+    },
+    "inst/extdata/penguins_raw.csv": {
+      "sha256": "144f623143c9360fd77322a4f86acb06dc198814dbd2669724c63e6457b907bd",
+      "bytes": 53098,
+      "git_blob": "ba99fbd527f0bb983b3d9615ef5c81a5917ab7d9"
+    },
+    "data-raw/penguins.R": {
+      "sha256": "38f1af859cbaaa2154599a9f4f2167456056b1cbc943b8ecde2bb8a756d785e7",
+      "bytes": 2044,
+      "git_blob": "48992a9a9ef727b062658530184db8f13c92979e"
+    }
+  }
+}

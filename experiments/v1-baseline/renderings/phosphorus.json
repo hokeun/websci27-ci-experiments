@@ -1,0 +1,50 @@
+[
+  {
+    "role": "frozen audit",
+    "url": "https://water.code-pages.usgs.gov/dataRetrieval/articles/samples_data.html",
+    "captured_at_utc": "2026-12-10T02:45:50+00:00",
+    "sha256": "675dee8c39472b3251d65f2b62eb5fe9f59433a3f1a036d14439703cb2484988",
+    "bytes": 75253,
+    "station": "USGS-04183500",
+    "prose_filtered": 1318,
+    "prose_html_line": 192,
+    "widget": "htmlwidget-ac96cb3ee4656e2e9ec3",
+    "rows": [
+      {
+        "characteristicUserSupplied": "Phosphorus as phosphorus, water, filtered",
+        "resultCount": 1,
+        "source_row_1_based": 107
+      },
+      {
+        "characteristicUserSupplied": "Phosphorus as phosphorus, water, unfiltered",
+        "resultCount": 1318,
+        "source_row_1_based": 3
+      }
+    ]
+  },
+  {
+    "role": "alternate rendering of same tutorial",
+    "url": "https://doi-usgs.github.io/dataRetrieval/articles/samples_data.html",
+    "captured_at_utc": "2026-12-10T04:09:32+00:00",
+    "http_status": 200,
+    "last_modified_http": "Tue, 13 Oct 2026 14:46:54 GMT",
+    "sha256": "5698a712ee9966e5586fa1f3dddbb895925fc7cba9e87534fd62f34a3012573d",
+    "bytes": 74027,
+    "station": "USGS-04183500",
+    "prose_filtered": 1310,
+    "prose_html_line": 191,
+    "widget": "htmlwidget-ac96cb3ee4656e2e9ec3",
+    "rows": [
+      {
+        "characteristicUserSupplied": "Phosphorus as phosphorus, water, filtered",
+        "resultCount": 1,
+        "source_row_1_based": 107
+      },
+      {
+        "characteristicUserSupplied": "Phosphorus as phosphorus, water, unfiltered",
+        "resultCount": 1310,
+        "source_row_1_based": 3
+      }
+    ]
+  }
+]

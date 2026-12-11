@@ -1,0 +1,12 @@
+{
+  "url": "https://api.waterdata.usgs.gov/stac/v0/search?collection=daily&filter=monitoring_location_id%3D%27USGS-02037500%27",
+  "started_at": "2026-12-10T02:58:55+00:00",
+  "http_status": 200,
+  "headers": {
+    "Content-Type": "application/geo+json"
+  },
+  "sha256": "544828bca40e18007ac4c178c0d73919c65703b373ca11857a2e18a86a18cd03",
+  "bytes": 9870,
+  "local_file": "raw/B/daily-stac.json",
+  "finished_at": "2026-12-10T02:58:58+00:00"
+}
