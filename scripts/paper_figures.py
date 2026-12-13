@@ -277,8 +277,9 @@ def source_table(usgs_file, harvard_file, output):
     for label, field in (("Filtered", "actually_filtered_results"), ("Unfiltered (selected)", "selected_unfiltered_results")):
         rows.append(f"{label} & {frozen[field]:,} & {alternate[field]:,}" + r" \\")
     rows += [r"\midrule", r"Fisher Tower input & Intervals & Mean ($^\circ$C) \\", r"\midrule"]
-    for name, label in (("station", "Station file"), ("bundled_subset", "Teaching subset")):
+    for name, label in (("station", "Station file"), ("bundled_subset", "Three-year file")):
         sample = harvard[name]
-        rows.append(f"{label} & {sample['unique_labels']:,} & {sample['mean_nonmissing_deg_C']}" + r" \\")
+        mean = Decimal(sample["mean_nonmissing_deg_C"])
+        rows.append(f"{label} & {sample['unique_labels']:,} & {mean:.2f}" + r" \\")
     rows += [r"\bottomrule", r"\end{tabular*}", r"\end{table}"]
     output.write_text("\n".join(rows) + "\n")
